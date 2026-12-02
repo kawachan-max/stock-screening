@@ -7006,9 +7006,9 @@
       "name": "DAIDO SIGNAL CO",
       "tab": "general",
       "score": 71,
-      "stock_price": 1004,
+      "stock_price": 983,
       "theoretical_price": 2487,
-      "upside_percent": 147.7
+      "upside_percent": 153.0
     },
     {
       "date": "2026-12-02",
@@ -7016,9 +7016,19 @@
       "name": "SOLEKIA LIMITED",
       "tab": "general",
       "score": 70,
-      "stock_price": 8080,
-      "theoretical_price": 34644,
-      "upside_percent": 328.8
+      "stock_price": 8100,
+      "theoretical_price": 35122,
+      "upside_percent": 333.6
+    },
+    {
+      "date": "2026-12-02",
+      "code": "5388",
+      "name": "KUNIMINE INDUSTRIES CO",
+      "tab": "general",
+      "score": 63,
+      "stock_price": 1238,
+      "theoretical_price": 2750,
+      "upside_percent": 122.1
     },
     {
       "date": "2026-12-02",
@@ -7026,9 +7036,9 @@
       "name": "LONSEAL CORP",
       "tab": "general",
       "score": 60,
-      "stock_price": 2475,
-      "theoretical_price": 6781,
-      "upside_percent": 174.0
+      "stock_price": 2476,
+      "theoretical_price": 6797,
+      "upside_percent": 174.5
     },
     {
       "date": "2026-12-02",
@@ -7036,9 +7046,9 @@
       "name": "AMG HOLDINGS CO LTD",
       "tab": "finance",
       "score": 70,
-      "stock_price": 1908,
-      "theoretical_price": 7420,
-      "upside_percent": 288.9
+      "stock_price": 1927,
+      "theoretical_price": 7395,
+      "upside_percent": 283.8
     },
     {
       "date": "2026-12-02",
@@ -7046,9 +7056,9 @@
       "name": "YOSHICON CO LTD",
       "tab": "finance",
       "score": 67,
-      "stock_price": 1891,
+      "stock_price": 1908,
       "theoretical_price": 6740,
-      "upside_percent": 256.4
+      "upside_percent": 253.2
     },
     {
       "date": "2026-12-02",
@@ -7056,9 +7066,9 @@
       "name": "FJ NEXT HOLDINGS CO LTD",
       "tab": "finance",
       "score": 65,
-      "stock_price": 1710,
-      "theoretical_price": 6940,
-      "upside_percent": 305.8
+      "stock_price": 1694,
+      "theoretical_price": 6920,
+      "upside_percent": 308.5
     },
     {
       "date": "2026-12-02",

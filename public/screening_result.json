@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T23:51:25+09:00",
+  "updated_at": "2026-12-02T23:49:47+09:00",
   "stocks": [
     {
       "code": "6743",
@@ -15,14 +15,14 @@
       "bonus_score": 1,
       "risk_penalty": -2,
       "forecast_adj": 0,
-      "net_cash_ratio": 1.6,
-      "per": 7.23,
-      "market_cap_oku": 113.9,
-      "dividend_yield": 3.77,
+      "net_cash_ratio": 1.63,
+      "per": 7.08,
+      "market_cap_oku": 111.6,
+      "dividend_yield": 3.78,
       "payout_ratio": 25.21,
       "roe": 6.44,
       "roic": 8.94,
-      "pbr": 0.54,
+      "pbr": 0.53,
       "ai_comment": "大同信号は鉄道信号・交通システムを手掛ける安定したインフラ関連企業。直近3期売上は207.7→219.1→257.0億円と一貫して増収基調を維持。営業利益も89.8%増と大幅改善しており、業績トレンドは良好。最新四半期（2026年2Q）も売上+9.4%・営業利益+49.6%・純利益+58.6%と勢いが継続しており、通期予想も増収増益見込み。鉄道インフラ向け信号システムは参入障壁が高く安定受注が見込めるが、公共事業依存度が高く受注の波がある。PBR0.54倍・PER7.3倍と割安圏にあるが、ROE6.44%は低水準で資本効率改善が課題。財務的には概ね健全だが配当・成長投資の観点から一層の収益性向上が期待される。",
       "risk_checks": {
         "roe_15_percent": false,
@@ -42,7 +42,7 @@
       "tenbagger_stars": 4,
       "tab": "general",
       "theoretical_price": 2487.0,
-      "upside_percent": 147.7
+      "upside_percent": 153.0
     },
     {
       "code": "9867",
@@ -59,9 +59,9 @@
       "risk_penalty": -2,
       "forecast_adj": 0,
       "net_cash_ratio": 1.57,
-      "per": 4.37,
-      "market_cap_oku": 69.8,
-      "dividend_yield": 0.89,
+      "per": 4.28,
+      "market_cap_oku": 70.0,
+      "dividend_yield": 0.87,
       "payout_ratio": 3.78,
       "roe": 13.26,
       "roic": 100.0,
@@ -84,8 +84,51 @@
       },
       "tenbagger_stars": 3,
       "tab": "general",
-      "theoretical_price": 34644.0,
-      "upside_percent": 328.8
+      "theoretical_price": 35122.0,
+      "upside_percent": 333.6
+    },
+    {
+      "code": "5388",
+      "name": "KUNIMINE INDUSTRIES CO",
+      "name_jp": "クニミネ工業",
+      "website": "https://www.kunimine.co.jp",
+      "market": "スタンダード",
+      "score": 63,
+      "valuation_score": 14,
+      "growth_score": 18,
+      "shareholder_score": 8,
+      "quality_score_detail": 10,
+      "bonus_score": 3,
+      "risk_penalty": -6,
+      "forecast_adj": 0,
+      "net_cash_ratio": 1.05,
+      "per": 9.99,
+      "market_cap_oku": 150.8,
+      "dividend_yield": 4.0,
+      "payout_ratio": 32.29,
+      "roe": 6.02,
+      "roic": 12.62,
+      "pbr": 0.67,
+      "ai_comment": "KUNIMINE INDUSTRIESは鉱物系素材（ベントナイト等）を主力とするニッチ素材メーカー。直近四半期（2026年2Q）では売上高+11.5%、営業利益+66.6%、純利益+40.0%と大幅な増収増益を達成しており、業績モメンタムは強い。3期の売上推移も156.8→157.1→170.8億円と着実な拡大傾向にある。通期予想（売上180億・営業利益19億）に向けて進捗も順調。ベントナイトはニッチ市場で競合が限られ一定の参入障壁を有するが、資源系素材であり価格変動リスクや需要変動リスクは内在。PBR0.66倍・PER9.8倍と割安感あるが、ROE6%は低水準でROE改善が今後の株価再評価の鍵となる。財務安定性は良好とみられるが継続モニタリングが必要。",
+      "risk_checks": {
+        "roe_15_percent": false,
+        "equity_ratio_50_percent": true,
+        "debt_to_profit_5x": false,
+        "fcf_stability": true,
+        "liquidity_risk": false,
+        "one_time_profit_risk": false
+      },
+      "trend_score": 9,
+      "quality_score": 7,
+      "chart_signals": {
+        "volume_surge": false,
+        "above_ma": false,
+        "near_high": false
+      },
+      "tenbagger_stars": 3,
+      "tab": "general",
+      "theoretical_price": 2750.0,
+      "upside_percent": 122.1
     },
     {
       "code": "4224",
@@ -102,9 +145,9 @@
       "risk_penalty": -2,
       "forecast_adj": 0,
       "net_cash_ratio": 1.13,
-      "per": 7.48,
-      "market_cap_oku": 114.0,
-      "dividend_yield": 4.07,
+      "per": 7.44,
+      "market_cap_oku": 114.1,
+      "dividend_yield": 4.04,
       "payout_ratio": 25.7,
       "roe": 5.17,
       "roic": 11.38,
@@ -127,51 +170,8 @@
       },
       "tenbagger_stars": 2,
       "tab": "general",
-      "theoretical_price": 6781.0,
-      "upside_percent": 174.0
-    },
-    {
-      "code": "4624",
-      "name": "ISAMU PAINT CO",
-      "name_jp": "イサム塗料",
-      "website": "https://www.isamu.co.jp",
-      "market": "スタンダード",
-      "score": 57,
-      "valuation_score": 17,
-      "growth_score": 16,
-      "shareholder_score": 9,
-      "quality_score_detail": 6,
-      "bonus_score": 1,
-      "risk_penalty": -6,
-      "forecast_adj": 0,
-      "net_cash_ratio": 1.52,
-      "per": 8.06,
-      "market_cap_oku": 75.9,
-      "dividend_yield": 1.25,
-      "payout_ratio": 10.11,
-      "roe": 4.18,
-      "roic": 6.74,
-      "pbr": 0.41,
-      "ai_comment": "ISAMU PAINT COは塗料メーカーとして安定した事業基盤を持つ。売上は3期連続増収（80.0→81.6→84.0億円）で推移し、直近営業利益は前期比45.9%増と大幅改善。最新四半期（2026年2Q）では売上+7.6%、営業利益+73.7%と加速しており、通期予想も増収増益を見込む。PERは8倍台と割安感があるが、PBR0.41倍・ROE4.18%と資本効率の低さが課題。塗料業界は参入障壁が一定程度あるが競争は激しく、原材料費の変動リスクも存在する。NC比1.52は財務的に問題ない水準。上方修正の可能性も排除できないが現時点では未確認。",
-      "risk_checks": {
-        "roe_15_percent": false,
-        "equity_ratio_50_percent": true,
-        "debt_to_profit_5x": false,
-        "fcf_stability": true,
-        "liquidity_risk": false,
-        "one_time_profit_risk": false
-      },
-      "trend_score": 10,
-      "quality_score": 4,
-      "chart_signals": {
-        "volume_surge": false,
-        "above_ma": true,
-        "near_high": true
-      },
-      "tenbagger_stars": 3,
-      "tab": "general",
-      "theoretical_price": 13380.0,
-      "upside_percent": 235.7
+      "theoretical_price": 6797.0,
+      "upside_percent": 174.5
     },
     {
       "code": "6365",
@@ -187,14 +187,14 @@
       "bonus_score": 2,
       "risk_penalty": -2,
       "forecast_adj": 0,
-      "net_cash_ratio": 1.04,
-      "per": 7.45,
-      "market_cap_oku": 219.2,
-      "dividend_yield": 4.04,
+      "net_cash_ratio": 1.02,
+      "per": 7.53,
+      "market_cap_oku": 225.0,
+      "dividend_yield": 3.98,
       "payout_ratio": 29.63,
       "roe": 8.53,
       "roic": 14.16,
-      "pbr": 0.69,
+      "pbr": 0.71,
       "ai_comment": "DMWコーポレーションは産業機械・設備関連の中堅企業。過去3期の売上推移（241→280.8→281.9億円）は着実な増収基調を示すが、直近の伸びは+0.4%と鈍化。営業利益は+8.0%増と収益改善が続く一方、最新2Q（2026年9月期）では売上が前年同期比▲5.7%と減収に転じており、通期予想（売上273億円）は前期実績281.9億円を下回る見通し。増益基調（OP+17.7%）は評価できるが、トップライン悪化は懸念材料。PER7.3倍・PBR0.68倍と割安感はあるが、ROE8.5%はやや物足りない。競争環境が厳しい産業財セクターにおける参入障壁は中程度と判断。",
       "risk_checks": {
         "roe_15_percent": false,
@@ -208,13 +208,13 @@
       "quality_score": 4,
       "chart_signals": {
         "volume_surge": false,
-        "above_ma": false,
-        "near_high": false
+        "above_ma": true,
+        "near_high": true
       },
       "tenbagger_stars": 2,
       "tab": "general",
-      "theoretical_price": 14433.0,
-      "upside_percent": 173.3
+      "theoretical_price": 14537.0,
+      "upside_percent": 168.2
     },
     {
       "code": "8152",
@@ -230,14 +230,14 @@
       "bonus_score": 2,
       "risk_penalty": -6,
       "forecast_adj": 0,
-      "net_cash_ratio": 1.28,
-      "per": 6.66,
-      "market_cap_oku": 122.3,
-      "dividend_yield": 1.57,
+      "net_cash_ratio": 1.26,
+      "per": 6.73,
+      "market_cap_oku": 123.4,
+      "dividend_yield": 1.58,
       "payout_ratio": 10.56,
       "roe": 6.66,
       "roic": 15.37,
-      "pbr": 0.5,
+      "pbr": 0.51,
       "ai_comment": "ソマール株式会社は化学・素材セクターの中堅企業。3期連続で売上増収トレンドを維持しており(266.5→303.6→312.0億円)、直近四半期(2026年2Q)では売上+13.1%・営業利益+31.0%・純利益+40.3%と加速感が顕著。通期予想も売上345億円・営業利益34.7億円と上振れ期待あり。ただしROE6.66%・PBR0.5倍と資本効率・市場評価は低位に留まり、収益性改善が課題。ニッチ素材分野での一定の参入障壁はあるが、汎用化学品との競合リスクも存在。PER8倍台は割安感あり。",
       "risk_checks": {
         "roe_15_percent": false,
@@ -257,7 +257,7 @@
       "tenbagger_stars": 2,
       "tab": "general",
       "theoretical_price": 16891.0,
-      "upside_percent": 167.7
+      "upside_percent": 165.2
     },
     {
       "code": "8046",
@@ -274,9 +274,9 @@
       "risk_penalty": -6,
       "forecast_adj": 0,
       "net_cash_ratio": 1.29,
-      "per": 6.87,
-      "market_cap_oku": 156.4,
-      "dividend_yield": 4.13,
+      "per": 6.94,
+      "market_cap_oku": 155.9,
+      "dividend_yield": 4.19,
       "payout_ratio": 28.78,
       "roe": 6.0,
       "roic": 7.45,
@@ -299,8 +299,51 @@
       },
       "tenbagger_stars": 4,
       "tab": "general",
-      "theoretical_price": 2853.0,
-      "upside_percent": 214.6
+      "theoretical_price": 2840.0,
+      "upside_percent": 214.2
+    },
+    {
+      "code": "4624",
+      "name": "ISAMU PAINT CO",
+      "name_jp": "イサム塗料",
+      "website": "https://www.isamu.co.jp",
+      "market": "スタンダード",
+      "score": 54,
+      "valuation_score": 14,
+      "growth_score": 16,
+      "shareholder_score": 9,
+      "quality_score_detail": 6,
+      "bonus_score": 1,
+      "risk_penalty": -6,
+      "forecast_adj": 0,
+      "net_cash_ratio": 1.48,
+      "per": 8.29,
+      "market_cap_oku": 78.1,
+      "dividend_yield": 1.25,
+      "payout_ratio": 10.11,
+      "roe": 4.18,
+      "roic": 6.74,
+      "pbr": 0.42,
+      "ai_comment": "ISAMU PAINT COは塗料メーカーとして安定した事業基盤を持つ。売上は3期連続増収（80.0→81.6→84.0億円）で推移し、直近営業利益は前期比45.9%増と大幅改善。最新四半期（2026年2Q）では売上+7.6%、営業利益+73.7%と加速しており、通期予想も増収増益を見込む。PERは8倍台と割安感があるが、PBR0.41倍・ROE4.18%と資本効率の低さが課題。塗料業界は参入障壁が一定程度あるが競争は激しく、原材料費の変動リスクも存在する。NC比1.52は財務的に問題ない水準。上方修正の可能性も排除できないが現時点では未確認。",
+      "risk_checks": {
+        "roe_15_percent": false,
+        "equity_ratio_50_percent": true,
+        "debt_to_profit_5x": false,
+        "fcf_stability": true,
+        "liquidity_risk": false,
+        "one_time_profit_risk": false
+      },
+      "trend_score": 10,
+      "quality_score": 4,
+      "chart_signals": {
+        "volume_surge": false,
+        "above_ma": true,
+        "near_high": true
+      },
+      "tenbagger_stars": 3,
+      "tab": "general",
+      "theoretical_price": 13380.0,
+      "upside_percent": 226.3
     },
     {
       "code": "5906",
@@ -317,13 +360,13 @@
       "risk_penalty": -6,
       "forecast_adj": 0,
       "net_cash_ratio": 1.03,
-      "per": 5.64,
-      "market_cap_oku": 105.7,
+      "per": 5.66,
+      "market_cap_oku": 106.1,
       "dividend_yield": 2.37,
       "payout_ratio": 11.15,
       "roe": 12.14,
       "roic": 17.45,
-      "pbr": 0.52,
+      "pbr": 0.53,
       "ai_comment": "MK精工は直近四半期（2026年2Q）で売上高が前年同期比-6.7%、営業利益-33.8%、純利益-35.3%と大幅な減収減益を記録しており、業績トレンドは明確に悪化している。通期予想も売上300億円・営業利益22億円・純利益15億円と前期比で営業利益が大幅下振れの見通し。年次ベースでは3期の売上推移が横ばいから微増だったが、最新四半期データが示すように足元の収益力は急速に低下。PER5.66倍・PBR0.53倍と割安感はあるが、ROEが12%台と水準は及第点。自動車関連・洗車機・農業機械など特定ニッチ市場での事業展開で一定の参入障壁はあるが、競争激化や需要変動リスクが顕在化している。上方修正の可能性は低く、慎重な判断が必要。",
       "risk_checks": {
         "roe_15_percent": false,
@@ -343,7 +386,7 @@
       "tenbagger_stars": 3,
       "tab": "general",
       "theoretical_price": 2770.0,
-      "upside_percent": 265.5
+      "upside_percent": 264.0
     },
     {
       "code": "5956",
@@ -360,9 +403,9 @@
       "risk_penalty": -6,
       "forecast_adj": 0,
       "net_cash_ratio": 2.1,
-      "per": 7.83,
-      "market_cap_oku": 50.4,
-      "dividend_yield": 2.74,
+      "per": 7.8,
+      "market_cap_oku": 50.2,
+      "dividend_yield": 2.72,
       "payout_ratio": 21.32,
       "roe": 4.26,
       "roic": 8.42,
@@ -386,7 +429,7 @@
       "tenbagger_stars": 3,
       "tab": "general",
       "theoretical_price": 1969.0,
-      "upside_percent": 246.1
+      "upside_percent": 247.3
     },
     {
       "code": "9845",
@@ -403,9 +446,9 @@
       "risk_penalty": -5,
       "forecast_adj": 0,
       "net_cash_ratio": 1.02,
-      "per": 7.26,
-      "market_cap_oku": 326.8,
-      "dividend_yield": 4.09,
+      "per": 7.25,
+      "market_cap_oku": 329.0,
+      "dividend_yield": 4.06,
       "payout_ratio": 35.05,
       "roe": 9.23,
       "roic": 24.45,
@@ -428,8 +471,8 @@
       },
       "tenbagger_stars": 1,
       "tab": "general",
-      "theoretical_price": 3444.0,
-      "upside_percent": 163.9
+      "theoretical_price": 3458.0,
+      "upside_percent": 163.1
     },
     {
       "code": "4625",
@@ -472,7 +515,7 @@
       "tenbagger_stars": 2,
       "tab": "general",
       "theoretical_price": 3742.0,
-      "upside_percent": 347.6
+      "upside_percent": 348.1
     },
     {
       "code": "8226",
@@ -488,10 +531,10 @@
       "bonus_score": 0,
       "risk_penalty": -12,
       "forecast_adj": 0,
-      "net_cash_ratio": 1.17,
-      "per": 6.28,
-      "market_cap_oku": 45.6,
-      "dividend_yield": 2.34,
+      "net_cash_ratio": 1.16,
+      "per": 6.26,
+      "market_cap_oku": 45.8,
+      "dividend_yield": 2.33,
       "payout_ratio": 14.6,
       "roe": 12.39,
       "roic": 51.52,
@@ -514,8 +557,8 @@
       },
       "tenbagger_stars": 3,
       "tab": "general",
-      "theoretical_price": 817.0,
-      "upside_percent": 171.4
+      "theoretical_price": 821.0,
+      "upside_percent": 171.8
     },
     {
       "code": "5819",
@@ -531,9 +574,9 @@
       "bonus_score": 2,
       "risk_penalty": -2,
       "forecast_adj": 0,
-      "net_cash_ratio": 1.34,
-      "per": 9.55,
-      "market_cap_oku": 113.7,
+      "net_cash_ratio": 1.33,
+      "per": 9.64,
+      "market_cap_oku": 114.8,
       "dividend_yield": 3.98,
       "payout_ratio": 40.88,
       "roe": 6.3,
@@ -557,8 +600,8 @@
       },
       "tenbagger_stars": 2,
       "tab": "general",
-      "theoretical_price": 4130.0,
-      "upside_percent": 149.1
+      "theoretical_price": 4129.0,
+      "upside_percent": 146.8
     },
     {
       "code": "6335",
@@ -574,14 +617,14 @@
       "bonus_score": 0,
       "risk_penalty": -13,
       "forecast_adj": 0,
-      "net_cash_ratio": 1.98,
-      "per": 3.51,
-      "market_cap_oku": 36.4,
+      "net_cash_ratio": 1.95,
+      "per": 3.57,
+      "market_cap_oku": 37.0,
       "dividend_yield": 0.0,
       "payout_ratio": 0.0,
       "roe": 11.3,
       "roic": 51.61,
-      "pbr": 0.4,
+      "pbr": 0.41,
       "ai_comment": "東京機械製作所は新聞印刷機械を主力とする産業機械メーカー。直近年次では売上高84.6億円（前期比+14.3%）と増収に転じたが、3期通算では93.2→74.0→84.6億円と変動が大きく安定性に欠ける。最新四半期（2026年2Q）では売上+21.4%と増収ながら営業損失△3.4億円・純損失△2.2億円と赤字転落しており、通期予想OP700百万円の達成には後半での大幅回復が必要。PBR0.4倍・PER3.5倍と割安感はあるが、ROE11.3%はまずまず。新聞印刷業界の構造的縮小が続く中、競争優位性は限定的。上期赤字の影響でトレンドスコアを引き下げ。",
       "risk_checks": {
         "roe_15_percent": false,
@@ -601,7 +644,7 @@
       "tenbagger_stars": 3,
       "tab": "general",
       "theoretical_price": 2483.0,
-      "upside_percent": 440.9
+      "upside_percent": 431.7
     },
     {
       "code": "5753",
@@ -617,14 +660,14 @@
       "bonus_score": 2,
       "risk_penalty": -19,
       "forecast_adj": 0,
-      "net_cash_ratio": 2.02,
-      "per": 4.39,
-      "market_cap_oku": 49.3,
-      "dividend_yield": 0.85,
+      "net_cash_ratio": 2.01,
+      "per": 4.42,
+      "market_cap_oku": 49.7,
+      "dividend_yield": 0.87,
       "payout_ratio": 2.85,
       "roe": 5.84,
       "roic": 21.62,
-      "pbr": 1.13,
+      "pbr": 1.14,
       "ai_comment": "NIPPON SHINDOは過去3期で売上が233.4→261.2→301.4億円と一貫して増収基調を維持。最新四半期（2026年2Q）では売上前年比+53.2%、営業利益+158.3%、純利益+128.1%と極めて力強い加速成長を示しており、通期予想も売上430億円・営業利益28億円と上方修正期待が高い。基礎素材セクターとして景気感応度は高いものの、足元の業績モメンタムは顕著。PER4.5倍・PBR1.15倍と割安感があり、ROE5.84%は低めで資本効率改善が課題。NC比約2.0は財務的に許容範囲内。競争優位性は業界平均的だが、足元の急回復が評価ポイント。",
       "risk_checks": {
         "roe_15_percent": false,
@@ -644,7 +687,7 @@
       "tenbagger_stars": 3,
       "tab": "general",
       "theoretical_price": 5422.0,
-      "upside_percent": 134.9
+      "upside_percent": 133.1
     },
     {
       "code": "7937",
@@ -663,7 +706,7 @@
       "net_cash_ratio": 1.49,
       "per": 9.93,
       "market_cap_oku": 378.2,
-      "dividend_yield": 4.97,
+      "dividend_yield": 4.96,
       "payout_ratio": 49.23,
       "roe": 5.27,
       "roic": 13.84,
@@ -704,9 +747,9 @@
       "risk_penalty": -6,
       "forecast_adj": 0,
       "net_cash_ratio": 1.21,
-      "per": 7.84,
-      "market_cap_oku": 227.4,
-      "dividend_yield": 4.96,
+      "per": 7.66,
+      "market_cap_oku": 226.1,
+      "dividend_yield": 4.92,
       "payout_ratio": 28.33,
       "roe": 5.01,
       "roic": 10.21,
@@ -729,8 +772,8 @@
       },
       "tenbagger_stars": 2,
       "tab": "general",
-      "theoretical_price": 3662.0,
-      "upside_percent": 210.6
+      "theoretical_price": 3671.0,
+      "upside_percent": 213.2
     },
     {
       "code": "7434",
@@ -746,9 +789,9 @@
       "bonus_score": 2,
       "risk_penalty": -5,
       "forecast_adj": 0,
-      "net_cash_ratio": 1.08,
-      "per": 7.6,
-      "market_cap_oku": 70.3,
+      "net_cash_ratio": 1.09,
+      "per": 7.51,
+      "market_cap_oku": 69.4,
       "dividend_yield": 2.25,
       "payout_ratio": 17.09,
       "roe": 5.03,
@@ -773,7 +816,7 @@
       "tenbagger_stars": 3,
       "tab": "general",
       "theoretical_price": 5215.0,
-      "upside_percent": 193.1
+      "upside_percent": 196.8
     },
     {
       "code": "9625",
@@ -790,9 +833,9 @@
       "risk_penalty": -12,
       "forecast_adj": 0,
       "net_cash_ratio": 1.16,
-      "per": 6.73,
-      "market_cap_oku": 49.5,
-      "dividend_yield": 5.54,
+      "per": 6.74,
+      "market_cap_oku": 49.6,
+      "dividend_yield": 5.56,
       "payout_ratio": 26.36,
       "roe": 7.84,
       "roic": 33.05,
@@ -816,7 +859,7 @@
       "tenbagger_stars": 3,
       "tab": "general",
       "theoretical_price": 2728.0,
-      "upside_percent": 203.1
+      "upside_percent": 202.5
     },
     {
       "code": "3321",
@@ -832,14 +875,14 @@
       "bonus_score": 1,
       "risk_penalty": -18,
       "forecast_adj": 0,
-      "net_cash_ratio": 1.13,
-      "per": 6.75,
-      "market_cap_oku": 140.7,
+      "net_cash_ratio": 1.15,
+      "per": 6.67,
+      "market_cap_oku": 138.9,
       "dividend_yield": 5.1,
       "payout_ratio": 30.6,
       "roe": 11.91,
       "roic": 21.32,
-      "pbr": 0.77,
+      "pbr": 0.76,
       "ai_comment": "MITACHIは過去3期で売上が389億→981億→1203億円と急拡大しており、直近通期でも売上+22.6%・営業利益+28.6%と増収増益を維持。ただし最新1Q（2026年8月期）ではYoY売上+13.9%と成長継続ながら、営業利益-3.8%・純利益-8.3%と減益に転じており、収益性の低下が懸念される。PER6.7・PBR0.77と割安感があるものの、ROE11.91%はやや物足りない水準。テクノロジー商社系の事業モデルは競争が激しく、利益率が低いため事業の質は平均的。通期予想売上1150億円に対し1Qは315億円と進捗率は約27%で概ね順調だが、利益の進捗は要注視。短期的な収益圧迫リスクと流動性・財務健全性を継続的にモニタリングする必要がある。",
       "risk_checks": {
         "roe_15_percent": false,
@@ -859,7 +902,7 @@
       "tenbagger_stars": 4,
       "tab": "general",
       "theoretical_price": 4510.0,
-      "upside_percent": 155.5
+      "upside_percent": 158.7
     },
     {
       "code": "6907",
@@ -876,13 +919,13 @@
       "risk_penalty": -13,
       "forecast_adj": 0,
       "net_cash_ratio": 1.1,
-      "per": 8.35,
-      "market_cap_oku": 57.1,
+      "per": 8.47,
+      "market_cap_oku": 57.5,
       "dividend_yield": 0.0,
       "payout_ratio": 0.0,
       "roe": 6.36,
       "roic": 4.6,
-      "pbr": 0.54,
+      "pbr": 0.55,
       "ai_comment": "GEOMATECは3期連続で増収を達成しており、直近の四半期（2026年2Q）では売上高+16.1%、営業利益+38.3%と加速傾向にある。フルイヤー予想は売上58.5億円・営業利益5億円と着実な成長軌道。ただしPBR0.55倍・ROE6.36%と資本効率は低く、収益性改善が課題。薄膜技術や透明導電膜など独自技術を持つが、半導体・電子部品業界の競争は激しく参入障壁は中程度。ネットキャッシュ比率が1.1と財務健全性は良好で流動性リスクは低い。PER8.4倍は割安感があるが、事業規模が小さく利益の振れ幅に注意が必要。",
       "risk_checks": {
         "roe_15_percent": false,
@@ -901,8 +944,8 @@
       },
       "tenbagger_stars": 3,
       "tab": "general",
-      "theoretical_price": 1687.0,
-      "upside_percent": 133.7
+      "theoretical_price": 1683.0,
+      "upside_percent": 131.5
     },
     {
       "code": "5757",
@@ -919,9 +962,9 @@
       "risk_penalty": -12,
       "forecast_adj": 0,
       "net_cash_ratio": 1.08,
-      "per": 6.94,
-      "market_cap_oku": 366.7,
-      "dividend_yield": 2.27,
+      "per": 6.97,
+      "market_cap_oku": 368.4,
+      "dividend_yield": 2.26,
       "payout_ratio": 14.92,
       "roe": 6.53,
       "roic": 25.85,
@@ -945,7 +988,7 @@
       "tenbagger_stars": 2,
       "tab": "general",
       "theoretical_price": 10216.0,
-      "upside_percent": 130.9
+      "upside_percent": 129.8
     },
     {
       "code": "5363",
@@ -961,10 +1004,10 @@
       "bonus_score": 2,
       "risk_penalty": -6,
       "forecast_adj": 0,
-      "net_cash_ratio": 1.34,
-      "per": 7.35,
-      "market_cap_oku": 281.3,
-      "dividend_yield": 6.79,
+      "net_cash_ratio": 1.33,
+      "per": 7.34,
+      "market_cap_oku": 283.0,
+      "dividend_yield": 6.73,
       "payout_ratio": 29.44,
       "roe": 7.93,
       "roic": 11.54,
@@ -987,8 +1030,8 @@
       },
       "tenbagger_stars": 2,
       "tab": "general",
-      "theoretical_price": 1792.0,
-      "upside_percent": 183.1
+      "theoretical_price": 1797.0,
+      "upside_percent": 182.1
     },
     {
       "code": "5697",
@@ -1004,10 +1047,10 @@
       "bonus_score": 3,
       "risk_penalty": -18,
       "forecast_adj": 0,
-      "net_cash_ratio": 1.11,
-      "per": 6.46,
-      "market_cap_oku": 51.3,
-      "dividend_yield": 9.38,
+      "net_cash_ratio": 1.13,
+      "per": 6.39,
+      "market_cap_oku": 50.7,
+      "dividend_yield": 9.42,
       "payout_ratio": 23.28,
       "roe": 5.92,
       "roic": 15.41,
@@ -1031,7 +1074,7 @@
       "tenbagger_stars": 3,
       "tab": "general",
       "theoretical_price": 2001.0,
-      "upside_percent": 135.6
+      "upside_percent": 138.4
     },
     {
       "code": "7614",
@@ -1048,9 +1091,9 @@
       "risk_penalty": -5,
       "forecast_adj": 0,
       "net_cash_ratio": 1.04,
-      "per": 9.61,
+      "per": 9.65,
       "market_cap_oku": 102.8,
-      "dividend_yield": 2.33,
+      "dividend_yield": 2.34,
       "payout_ratio": 22.45,
       "roe": 5.21,
       "roic": 16.56,
@@ -1073,8 +1116,8 @@
       },
       "tenbagger_stars": 2,
       "tab": "general",
-      "theoretical_price": 3907.0,
-      "upside_percent": 153.5
+      "theoretical_price": 3902.0,
+      "upside_percent": 153.2
     },
     {
       "code": "2795",
@@ -1090,9 +1133,9 @@
       "bonus_score": 2,
       "risk_penalty": -6,
       "forecast_adj": 0,
-      "net_cash_ratio": 1.31,
-      "per": 9.4,
-      "market_cap_oku": 48.9,
+      "net_cash_ratio": 1.3,
+      "per": 9.46,
+      "market_cap_oku": 49.2,
       "dividend_yield": 2.65,
       "payout_ratio": 24.86,
       "roe": 5.38,
@@ -1110,14 +1153,14 @@
       "trend_score": 7,
       "quality_score": 4,
       "chart_signals": {
-        "volume_surge": false,
+        "volume_surge": true,
         "above_ma": false,
         "near_high": true
       },
       "tenbagger_stars": 2,
       "tab": "general",
       "theoretical_price": 2445.0,
-      "upside_percent": 158.7
+      "upside_percent": 157.1
     },
     {
       "code": "6229",
@@ -1133,9 +1176,9 @@
       "bonus_score": 2,
       "risk_penalty": -20,
       "forecast_adj": 0,
-      "net_cash_ratio": 1.04,
-      "per": 8.38,
-      "market_cap_oku": 63.1,
+      "net_cash_ratio": 1.03,
+      "per": 8.41,
+      "market_cap_oku": 63.4,
       "dividend_yield": 3.46,
       "payout_ratio": 35.42,
       "roe": 7.4,
@@ -1160,7 +1203,7 @@
       "tenbagger_stars": 3,
       "tab": "general",
       "theoretical_price": 3777.0,
-      "upside_percent": 161.4
+      "upside_percent": 160.3
     },
     {
       "code": "5368",
@@ -1176,14 +1219,14 @@
       "bonus_score": 2,
       "risk_penalty": -6,
       "forecast_adj": 0,
-      "net_cash_ratio": 1.13,
-      "per": 8.38,
-      "market_cap_oku": 79.6,
-      "dividend_yield": 4.35,
+      "net_cash_ratio": 1.15,
+      "per": 8.27,
+      "market_cap_oku": 78.2,
+      "dividend_yield": 4.37,
       "payout_ratio": 36.61,
       "roe": 7.96,
       "roic": 17.48,
-      "pbr": 0.54,
+      "pbr": 0.53,
       "ai_comment": "直近の年次業績では売上が143.9億円（前年比+17.8%）、営業利益は+56.9%と大幅改善を示したが、最新四半期（2026年2Q累計）では売上-15.6%、営業利益-39.7%、純利益-48.1%と急激な悪化が顕在化。通期予想も売上130.5億円、営業利益11.3億円と前期実績を下回る水準にとどまる。断熱材関連の産業財メーカーとして一定の市場基盤は持つが、競争優位性は限定的。PBR0.54倍・PER8.4倍と割安感はあるが、ROE7.96%と資本効率は低く、直近の業績急落がリスク要因。四半期データを重視すると業績トレンドは明確に悪化局面にある。",
       "risk_checks": {
         "roe_15_percent": false,
@@ -1202,51 +1245,8 @@
       },
       "tenbagger_stars": 2,
       "tab": "general",
-      "theoretical_price": 2494.0,
-      "upside_percent": 172.2
-    },
-    {
-      "code": "5189",
-      "name": "SAKURA RUBBER CO",
-      "name_jp": "櫻護謨",
-      "website": "https://www.sakura-rubber.co.jp",
-      "market": "スタンダード",
-      "score": 42,
-      "valuation_score": 18,
-      "growth_score": 9,
-      "shareholder_score": 6,
-      "quality_score_detail": 11,
-      "bonus_score": 0,
-      "risk_penalty": -13,
-      "forecast_adj": 0,
-      "net_cash_ratio": 1.01,
-      "per": 3.99,
-      "market_cap_oku": 57.1,
-      "dividend_yield": 1.68,
-      "payout_ratio": 20.26,
-      "roe": 6.66,
-      "roic": 15.04,
-      "pbr": 0.55,
-      "ai_comment": "SAKURA RUBBER COは直近2Q（2026年9月期）で売上高+13.9%増収を確認。年間ベースでも売上121.9→133.5→145.4億円と3期間で回復傾向を示し、営業利益は前期比+91.3%と大幅改善。ゴム製品製造という特定ニッチ市場に特化し一定の参入障壁を持つ。ただしPBR0.56倍・PER4倍台は割安圏だが、ROE6.66%は低水準でありROE15%基準には届かない。自己資本比率や有利子負債の詳細は限定的だが、NC比1.00付近は財務中立的。通期予想は売上140億円・営業利益6.9億円と前期比微減見通しが示されており、成長一服の懸念もある。競合との差別化度合いや受注安定性が今後の焦点となる。",
-      "risk_checks": {
-        "roe_15_percent": false,
-        "equity_ratio_50_percent": true,
-        "debt_to_profit_5x": false,
-        "fcf_stability": true,
-        "liquidity_risk": false,
-        "one_time_profit_risk": true
-      },
-      "trend_score": 7,
-      "quality_score": 4,
-      "chart_signals": {
-        "volume_surge": false,
-        "above_ma": false,
-        "near_high": false
-      },
-      "tenbagger_stars": 2,
-      "tab": "general",
-      "theoretical_price": 9607.0,
-      "upside_percent": 225.5
+      "theoretical_price": 2490.0,
+      "upside_percent": 176.7
     },
     {
       "code": "1758",
@@ -1262,10 +1262,10 @@
       "bonus_score": 1,
       "risk_penalty": -13,
       "forecast_adj": 0,
-      "net_cash_ratio": 1.51,
-      "per": 8.49,
-      "market_cap_oku": 43.5,
-      "dividend_yield": 2.96,
+      "net_cash_ratio": 1.5,
+      "per": 8.51,
+      "market_cap_oku": 43.6,
+      "dividend_yield": 2.99,
       "payout_ratio": 23.42,
       "roe": 4.87,
       "roic": 9.79,
@@ -1289,7 +1289,7 @@
       "tenbagger_stars": 3,
       "tab": "general",
       "theoretical_price": 6768.0,
-      "upside_percent": 211.2
+      "upside_percent": 210.6
     },
     {
       "code": "8135",
@@ -1305,14 +1305,14 @@
       "bonus_score": 2,
       "risk_penalty": -12,
       "forecast_adj": 0,
-      "net_cash_ratio": 1.4,
-      "per": 7.51,
-      "market_cap_oku": 82.0,
-      "dividend_yield": 4.31,
+      "net_cash_ratio": 1.42,
+      "per": 7.37,
+      "market_cap_oku": 80.6,
+      "dividend_yield": 4.3,
       "payout_ratio": 32.24,
       "roe": 6.36,
       "roic": 19.67,
-      "pbr": 0.53,
+      "pbr": 0.52,
       "ai_comment": "ゼット株式会社は野球用品を中心とするスポーツ用品メーカー。過去3期の売上高は519.6→553.1→586.5億円と連続増収を達成し、直近2Qも前年同期比で売上+2.9%・営業利益+26.9%・純利益+30.7%と増収増益基調を維持している。ただし営業利益率は約1.7%と薄利であり収益性の改善が課題。PBR0.53倍・PER7.5倍と割安感はあるが、ROE6.36%は低水準。スポーツ用品市場は競合が多く参入障壁は中程度。NC比1.4倍は許容範囲内だが、財務の厚みは限定的。国内スポーツ市場の成熟化・少子化による需要縮小リスクに留意が必要。",
       "risk_checks": {
         "roe_15_percent": false,
@@ -1331,8 +1331,8 @@
       },
       "tenbagger_stars": 2,
       "tab": "general",
-      "theoretical_price": 879.0,
-      "upside_percent": 109.7
+      "theoretical_price": 880.0,
+      "upside_percent": 113.5
     },
     {
       "code": "6159",
@@ -1348,14 +1348,14 @@
       "bonus_score": 1,
       "risk_penalty": -13,
       "forecast_adj": 0,
-      "net_cash_ratio": 1.15,
-      "per": 8.3,
-      "market_cap_oku": 90.3,
+      "net_cash_ratio": 1.11,
+      "per": 8.62,
+      "market_cap_oku": 93.8,
       "dividend_yield": 0.6,
       "payout_ratio": 16.73,
       "roe": 5.76,
       "roic": 9.16,
-      "pbr": 0.61,
+      "pbr": 0.63,
       "ai_comment": "直近四半期（FY2026/8期）では売上高が前年比-10.5%と減収に転じており、過去3期の売上推移（51.8→47.0→57.8億円）で示された回復基調が一服した形。営業利益は横ばい（+0.0%）ながら純利益は+43.1%と特別利益等の影響で増加。PBR0.62倍・PER8.4倍と割安感は強いが、ROE5.76%と収益性は低め。産業機械メーカーとして一定のニッチ技術は保有するが市場規模・競争環境に制約あり。ネットキャッシュ比率1.14倍と財務健全性は良好。減収転換が続くか否かが今後の焦点。",
       "risk_checks": {
         "roe_15_percent": false,
@@ -1375,7 +1375,7 @@
       "tenbagger_stars": 2,
       "tab": "general",
       "theoretical_price": 4971.0,
-      "upside_percent": 150.5
+      "upside_percent": 141.3
     },
     {
       "code": "6390",
@@ -1391,9 +1391,9 @@
       "bonus_score": 1,
       "risk_penalty": -12,
       "forecast_adj": 0,
-      "net_cash_ratio": 1.9,
-      "per": 2.53,
-      "market_cap_oku": 123.1,
+      "net_cash_ratio": 1.91,
+      "per": 2.52,
+      "market_cap_oku": 122.6,
       "dividend_yield": 6.39,
       "payout_ratio": 14.94,
       "roe": 10.66,
@@ -1418,7 +1418,7 @@
       "tenbagger_stars": 2,
       "tab": "general",
       "theoretical_price": 7399.0,
-      "upside_percent": 575.1
+      "upside_percent": 578.1
     },
     {
       "code": "1420",
@@ -1435,7 +1435,7 @@
       "risk_penalty": -18,
       "forecast_adj": 0,
       "net_cash_ratio": 1.55,
-      "per": 7.85,
+      "per": 7.88,
       "market_cap_oku": 76.9,
       "dividend_yield": 4.06,
       "payout_ratio": 31.96,
@@ -1460,8 +1460,8 @@
       },
       "tenbagger_stars": 3,
       "tab": "general",
-      "theoretical_price": 1534.0,
-      "upside_percent": 149.4
+      "theoretical_price": 1528.0,
+      "upside_percent": 148.5
     },
     {
       "code": "1768",
@@ -1477,14 +1477,14 @@
       "bonus_score": 1,
       "risk_penalty": -26,
       "forecast_adj": 0,
-      "net_cash_ratio": 1.1,
-      "per": 5.72,
-      "market_cap_oku": 73.6,
-      "dividend_yield": 5.0,
+      "net_cash_ratio": 1.11,
+      "per": 5.67,
+      "market_cap_oku": 73.0,
+      "dividend_yield": 4.96,
       "payout_ratio": 28.39,
       "roe": 13.15,
       "roic": 29.6,
-      "pbr": 0.69,
+      "pbr": 0.68,
       "ai_comment": "SONEC CORPは直近年度で売上49.7%増・営業利益184.7%増と急回復を遂げたが、最新四半期（2026年2Q）では売上+10.4%に対し営業利益▲16.6%・純利益▲14.7%と減益基調に転じており、収益性の低下が懸念される。過去3期の売上推移は161.8→152.0→227.5億円と一時落ち込みがあり、安定成長とは言い難い。PER5.7倍・PBR0.68倍と割安感はあるが、ROE13.15%はやや物足りず15%に届かない。産業財セクター特有の景気感応度の高さも変動リスクを高める。四半期ベースの利益縮小を踏まえると業績モメンタムは鈍化局面にあり、今後の通期進捗率と受注動向の確認が必要。",
       "risk_checks": {
         "roe_15_percent": false,
@@ -1504,7 +1504,7 @@
       "tenbagger_stars": 3,
       "tab": "general",
       "theoretical_price": 3283.0,
-      "upside_percent": 225.7
+      "upside_percent": 228.6
     },
     {
       "code": "9193",
@@ -1520,14 +1520,14 @@
       "bonus_score": 1,
       "risk_penalty": -20,
       "forecast_adj": 0,
-      "net_cash_ratio": 1.2,
+      "net_cash_ratio": 1.19,
       "per": 1.52,
-      "market_cap_oku": 78.3,
+      "market_cap_oku": 78.7,
       "dividend_yield": 2.54,
       "payout_ratio": 3.74,
       "roe": 17.88,
       "roic": 0.68,
-      "pbr": 0.27,
+      "pbr": 0.28,
       "ai_comment": "東京汽船は内航海運・港湾運送を主軸とするインダストリアルズ企業。直近通期では売上131.4億円(前期比+9.2%)と増収を達成し、営業利益も120.7%増と大幅改善。ただし最新四半期(2026年2Q)では売上-2.8%と減収基調に転じており、通期予想では営業損失(-273百万円)・純利益114百万円と大幅な収益悪化が見込まれる。PER1.47倍・PBR0.27倍と極めて割安だが、ROE17.88%は高水準。内航海運は国内物流インフラとして安定需要を持つ反面、競合との価格競争や燃料費上昇リスクが大きく、収益の振れ幅も大きい。純利益50.5億円は特別利益等の一時要因が含まれている可能性が高く注意が必要。今後の業績回復が焦点。",
       "risk_checks": {
         "roe_15_percent": true,
@@ -1547,7 +1547,7 @@
       "tenbagger_stars": 4,
       "tab": "general",
       "theoretical_price": 9721.0,
-      "upside_percent": 1135.2
+      "upside_percent": 1129.0
     },
     {
       "code": "9980",
@@ -1563,14 +1563,14 @@
       "bonus_score": 0,
       "risk_penalty": -19,
       "forecast_adj": 0,
-      "net_cash_ratio": 1.24,
-      "per": 7.36,
-      "market_cap_oku": 74.2,
-      "dividend_yield": 1.19,
+      "net_cash_ratio": 1.22,
+      "per": 7.54,
+      "market_cap_oku": 76.0,
+      "dividend_yield": 1.22,
       "payout_ratio": 8.83,
       "roe": 6.08,
       "roic": 4.49,
-      "pbr": 0.5,
+      "pbr": 0.51,
       "ai_comment": "MRK HOLDINGSは3期連続で売上増収を達成しており、直近2Qでは営業利益が前年同期比+340%と大幅改善。ただし売上成長率は鈍化傾向（+0.4%）で、Consumer Cyclical特有の景気感応度リスクがある。PBR0.51倍・PER7.4倍と割安感はあるが、ROE6.08%は15%を大きく下回り資本効率に課題。NC比1.22はほぼ適正水準。事業の競争優位性は業界内で平均的であり、価格競争や需要変動への耐性は限定的。通期予想（売上225億・営業利益20億）は達成可能な水準に見え、下半期の収益回復に期待が持てる。",
       "risk_checks": {
         "roe_15_percent": false,
@@ -1590,7 +1590,7 @@
       "tenbagger_stars": 3,
       "tab": "general",
       "theoretical_price": 245.0,
-      "upside_percent": 198.7
+      "upside_percent": 191.6
     },
     {
       "code": "4925",
@@ -1633,7 +1633,7 @@
       "tenbagger_stars": 3,
       "tab": "general",
       "theoretical_price": 3779.0,
-      "upside_percent": 130.4
+      "upside_percent": 130.6
     },
     {
       "code": "1443",
@@ -1649,9 +1649,9 @@
       "bonus_score": 1,
       "risk_penalty": -13,
       "forecast_adj": 0,
-      "net_cash_ratio": 1.11,
-      "per": 6.13,
-      "market_cap_oku": 37.3,
+      "net_cash_ratio": 1.1,
+      "per": 6.21,
+      "market_cap_oku": 37.8,
       "dividend_yield": 0.48,
       "payout_ratio": 2.93,
       "roe": 4.75,
@@ -1676,7 +1676,7 @@
       "tenbagger_stars": 3,
       "tab": "general",
       "theoretical_price": 1098.0,
-      "upside_percent": 377.5
+      "upside_percent": 371.4
     },
     {
       "code": "4119",
@@ -1693,9 +1693,9 @@
       "risk_penalty": -19,
       "forecast_adj": 0,
       "net_cash_ratio": 1.04,
-      "per": 5.51,
-      "market_cap_oku": 104.2,
-      "dividend_yield": 2.69,
+      "per": 5.58,
+      "market_cap_oku": 104.7,
+      "dividend_yield": 2.71,
       "payout_ratio": 8.31,
       "roe": 5.18,
       "roic": 8.05,
@@ -1718,8 +1718,8 @@
       },
       "tenbagger_stars": 3,
       "tab": "general",
-      "theoretical_price": 17932.0,
-      "upside_percent": 170.1
+      "theoretical_price": 17850.0,
+      "upside_percent": 167.6
     },
     {
       "code": "1850",
@@ -1735,14 +1735,14 @@
       "bonus_score": 0,
       "risk_penalty": -19,
       "forecast_adj": 0,
-      "net_cash_ratio": 1.4,
-      "per": 5.8,
-      "market_cap_oku": 118.3,
-      "dividend_yield": 1.89,
+      "net_cash_ratio": 1.38,
+      "per": 5.88,
+      "market_cap_oku": 120.0,
+      "dividend_yield": 1.9,
       "payout_ratio": 11.0,
       "roe": 10.62,
       "roic": 21.78,
-      "pbr": 0.59,
+      "pbr": 0.6,
       "ai_comment": "南海辰村建設は直近四半期で売上高が前年比-4.4%と減収が続き、通期予想も売上527億円・営業利益25億円と過去3期の売上推移（436→529→458億円）を見ると増減が不安定。直近本決算では減収（-13.5%）ながら営業利益は+19.4%と採算改善が見られる点は評価できる。ただし四半期ベースでは営業利益のわずかな増加（+1.8%）に留まり、成長モメンタムは弱い。建設業界は競争激化・工事採算変動リスクが大きく事業の質は平均的。PER5.8倍・PBR0.6倍と割安感はあるがROEは10.6%と基準の15%に未達。有利子負債対利益倍率はNC比1.39倍と財務健全性は一定程度保たれている。",
       "risk_checks": {
         "roe_15_percent": false,
@@ -1762,7 +1762,7 @@
       "tenbagger_stars": 3,
       "tab": "general",
       "theoretical_price": 1442.0,
-      "upside_percent": 241.8
+      "upside_percent": 237.0
     },
     {
       "code": "8041",
@@ -1779,9 +1779,9 @@
       "risk_penalty": -26,
       "forecast_adj": 0,
       "net_cash_ratio": 1.03,
-      "per": 4.71,
-      "market_cap_oku": 218.6,
-      "dividend_yield": 4.29,
+      "per": 4.66,
+      "market_cap_oku": 219.1,
+      "dividend_yield": 4.25,
       "payout_ratio": 19.4,
       "roe": 12.98,
       "roic": 13.54,
@@ -1804,8 +1804,8 @@
       },
       "tenbagger_stars": 3,
       "tab": "general",
-      "theoretical_price": 15001.0,
-      "upside_percent": 270.4
+      "theoretical_price": 15117.0,
+      "upside_percent": 272.3
     },
     {
       "code": "7887",
@@ -1821,10 +1821,10 @@
       "bonus_score": 2,
       "risk_penalty": -27,
       "forecast_adj": 0,
-      "net_cash_ratio": 1.17,
-      "per": 4.89,
-      "market_cap_oku": 59.3,
-      "dividend_yield": 3.25,
+      "net_cash_ratio": 1.18,
+      "per": 4.88,
+      "market_cap_oku": 59.1,
+      "dividend_yield": 3.27,
       "payout_ratio": 16.01,
       "roe": 6.92,
       "roic": 6.97,
@@ -1848,7 +1848,7 @@
       "tenbagger_stars": 3,
       "tab": "general",
       "theoretical_price": 6265.0,
-      "upside_percent": 412.7
+      "upside_percent": 414.4
     },
     {
       "code": "5986",
@@ -1864,14 +1864,14 @@
       "bonus_score": 0,
       "risk_penalty": -20,
       "forecast_adj": 0,
-      "net_cash_ratio": 1.52,
-      "per": 2.67,
-      "market_cap_oku": 51.8,
-      "dividend_yield": 2.55,
+      "net_cash_ratio": 1.51,
+      "per": 2.68,
+      "market_cap_oku": 52.0,
+      "dividend_yield": 2.6,
       "payout_ratio": 6.94,
       "roe": 6.46,
       "roic": 3.61,
-      "pbr": 0.3,
+      "pbr": 0.31,
       "ai_comment": "MOLITEC STEELは鉄鋼・スチール加工のBasic Materialsセクター。過去3期売上は507.7→505.0→481.9億円と緩やかな減収トレンドが続くが、直近四半期（2026年2Q）では営業利益が前年比+1440.7%、純利益+745.8%と急回復。通期予想売上490億円・営業利益7.2億円に対し上半期で416百万円を達成しており進捗は順調。PER2.7倍・PBR0.31倍と割安感が強い一方、ROE6.46%は低水準。鉄鋼業界は景気変動・原材料費の影響を強く受け競争優位性は限定的。NC比1.49はネットキャッシュが潤沢で財務安定性は高い。収益性改善の兆しはあるが、構造的な競争環境の厳しさとセクター特性上の利益率の低さがリスク要因となる。",
       "risk_checks": {
         "roe_15_percent": false,
@@ -1891,7 +1891,7 @@
       "tenbagger_stars": 3,
       "tab": "general",
       "theoretical_price": 1077.0,
-      "upside_percent": 366.3
+      "upside_percent": 364.3
     },
     {
       "code": "1887",
@@ -1908,13 +1908,13 @@
       "risk_penalty": -26,
       "forecast_adj": 0,
       "net_cash_ratio": 1.26,
-      "per": 6.93,
-      "market_cap_oku": 397.4,
-      "dividend_yield": 6.05,
+      "per": 6.91,
+      "market_cap_oku": 398.2,
+      "dividend_yield": 6.02,
       "payout_ratio": 27.82,
       "roe": 7.66,
       "roic": 9.99,
-      "pbr": 0.55,
+      "pbr": 0.56,
       "ai_comment": "JDC CORPORATIONは産業系銘柄で、直近本決算では売上9.6%増・営業利益208.5%増と大幅改善を達成。ただし過去3期売上推移は1357→1234→1352億円と一度落込みがあり連続増収ではない。最新四半期（2026年1Q）では売上前年比-7.1%と減収に転じており、通期予想も売上1370億円・営業利益63億円と前期比で微増にとどまる見込み。PER6.9倍・PBR0.55倍と割安感はあるが、ROE7.66%は15%を大きく下回る。産業系のエンジニアリング・設備系事業は競争が激しく参入障壁は平均的。四半期での減収傾向と利益水準の低さはリスク要因として注視が必要。",
       "risk_checks": {
         "roe_15_percent": false,
@@ -1933,7 +1933,7 @@
       },
       "tenbagger_stars": 2,
       "tab": "general",
-      "theoretical_price": 1057.0,
+      "theoretical_price": 1059.0,
       "upside_percent": 112.2
     },
     {
@@ -1950,10 +1950,10 @@
       "bonus_score": 1,
       "risk_penalty": -20,
       "forecast_adj": 0,
-      "net_cash_ratio": 1.03,
-      "per": 8.42,
-      "market_cap_oku": 184.2,
-      "dividend_yield": 6.22,
+      "net_cash_ratio": 1.04,
+      "per": 8.37,
+      "market_cap_oku": 183.0,
+      "dividend_yield": 6.23,
       "payout_ratio": 52.42,
       "roe": 7.76,
       "roic": 13.02,
@@ -1977,7 +1977,7 @@
       "tenbagger_stars": 2,
       "tab": "general",
       "theoretical_price": 3124.0,
-      "upside_percent": 174.0
+      "upside_percent": 175.7
     },
     {
       "code": "5282",
@@ -1993,14 +1993,14 @@
       "bonus_score": 1,
       "risk_penalty": -30,
       "forecast_adj": 0,
-      "net_cash_ratio": 1.42,
+      "net_cash_ratio": 1.41,
       "per": 4.73,
-      "market_cap_oku": 110.6,
-      "dividend_yield": 3.89,
+      "market_cap_oku": 110.9,
+      "dividend_yield": 3.88,
       "payout_ratio": 18.33,
       "roe": 7.37,
       "roic": 8.39,
-      "pbr": 0.44,
+      "pbr": 0.45,
       "ai_comment": "GEOSTR CORPは過去3期で売上が269.1→285.3→288.6億円と緩やかな増収傾向を示し、直近営業利益も前期比32.2%増と大幅改善。しかし最新四半期（2026年2Q）では売上が前年同期比-31.8%、営業利益-77.2%と急激に悪化しており、通期予想も売上256億円と年間288.6億円から大幅下落が見込まれる。PERは4.71と割安感があるものの、PBR0.44倍・ROE7.37%と資本効率は低水準。資材・建設系セクターで参入障壁は平均的。四半期の急落リスクを重視し、業績トレンドの評価を引き下げる。流動性リスクと業績の急変動に注意が必要。",
       "risk_checks": {
         "roe_15_percent": false,
@@ -2019,8 +2019,8 @@
       },
       "tenbagger_stars": 2,
       "tab": "general",
-      "theoretical_price": 1200.0,
-      "upside_percent": 232.3
+      "theoretical_price": 1201.0,
+      "upside_percent": 231.8
     },
     {
       "code": "6844",
@@ -2038,8 +2038,8 @@
       "forecast_adj": 0,
       "net_cash_ratio": 1.13,
       "per": 6.81,
-      "market_cap_oku": 260.3,
-      "dividend_yield": 3.9,
+      "market_cap_oku": 260.5,
+      "dividend_yield": 3.91,
       "payout_ratio": 26.64,
       "roe": 7.79,
       "roic": 5.0,
@@ -2063,7 +2063,7 @@
       "tenbagger_stars": 2,
       "tab": "general",
       "theoretical_price": 8460.0,
-      "upside_percent": 231.1
+      "upside_percent": 230.9
     },
     {
       "code": "7521",
@@ -2079,14 +2079,14 @@
       "bonus_score": 0,
       "risk_penalty": -26,
       "forecast_adj": 0,
-      "net_cash_ratio": 1.35,
-      "per": 9.6,
-      "market_cap_oku": 175.1,
+      "net_cash_ratio": 1.33,
+      "per": 9.75,
+      "market_cap_oku": 177.9,
       "dividend_yield": 1.4,
       "payout_ratio": 13.44,
       "roe": 7.59,
       "roic": 34.98,
-      "pbr": 0.47,
+      "pbr": 0.48,
       "ai_comment": "MUSASHIは過去3期で売上が331→374→406億円と着実に拡大し、直近期の営業増益率は約39%と高水準。しかし最新四半期（2026年2Q）では売上が前年同期比-26.5%、営業利益-93.1%と急激に悪化しており、通期予想も営業利益596百万円と年間ベースで大幅な減益見通し。産業機械・精密部品系のインダストリアルセクターであり、競争優位性は平均的。PBR0.47倍・PER9.6倍と割安感はあるが、ROE7.6%と低めで収益性に課題。四半期の急落はリスク要因として重視すべきであり、直近の業績トレンドは大きく後退している。",
       "risk_checks": {
         "roe_15_percent": false,
@@ -2106,7 +2106,7 @@
       "tenbagger_stars": 2,
       "tab": "general",
       "theoretical_price": 6319.0,
-      "upside_percent": 145.9
+      "upside_percent": 142.1
     },
     {
       "code": "7266",
@@ -2122,14 +2122,14 @@
       "bonus_score": 2,
       "risk_penalty": -26,
       "forecast_adj": 0,
-      "net_cash_ratio": 1.59,
-      "per": 8.7,
-      "market_cap_oku": 193.1,
-      "dividend_yield": 3.5,
+      "net_cash_ratio": 1.58,
+      "per": 8.8,
+      "market_cap_oku": 193.9,
+      "dividend_yield": 3.52,
       "payout_ratio": 29.7,
       "roe": 4.45,
       "roic": 5.31,
-      "pbr": 0.34,
+      "pbr": 0.35,
       "ai_comment": "今仙電機製作所は自動車部品（シートアジャスター等）を主力とするConsumer Cyclical銘柄。過去3期売上は997→943→871億円と連続減収傾向が続いており、直近通期でも売上-7.6%と厳しい。一方、直近2Q（2026年9月期）では売上+2.0%、営業利益+152.5%と収益性が大きく改善しており、コスト削減・構造改革の効果が表れ始めた可能性がある。ただし純利益は-23.9%と一過性要因も疑われる。PBR0.35倍・PER8.7倍と割安感は強いが、ROE4.45%と資本効率は低く、自動車業界の電動化シフトで競争環境は依然厳しい。NC比1.58はやや高く財務負担に留意が必要。通期予想売上860億円・営業利益30億円と回復軌道を想定するが、減収基調からの完全脱却にはなお時間を要する見込み。",
       "risk_checks": {
         "roe_15_percent": false,
@@ -2148,8 +2148,8 @@
       },
       "tenbagger_stars": 3,
       "tab": "general",
-      "theoretical_price": 2866.0,
-      "upside_percent": 215.7
+      "theoretical_price": 2860.0,
+      "upside_percent": 213.6
     }
   ]
 }
