@@ -61,7 +61,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: unbalanced braces",
     "source_urls": [],
-    "reviewed_at": "2026-11-30"
+    "reviewed_at": "2026-12-03"
   },
   "5280": {
     "review_status": "neutral",
@@ -70,9 +70,9 @@
     "score_adjustment": 0,
     "add_badges": [],
     "ir_comment": "",
-    "review_note": "IR審査エラー: unbalanced braces",
+    "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-11-30"
+    "reviewed_at": "2026-12-03"
   },
   "8881": {
     "review_status": "neutral",
@@ -83,7 +83,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-11-30"
+    "reviewed_at": "2026-12-03"
   },
   "8935": {
     "review_status": "positive",
@@ -162,9 +162,9 @@
     "score_adjustment": 0,
     "add_badges": [],
     "ir_comment": "",
-    "review_note": "IR審査エラー: unbalanced braces",
+    "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-11-30"
+    "reviewed_at": "2026-12-03"
   },
   "8891": {
     "review_status": "positive",
@@ -229,9 +229,9 @@
     "score_adjustment": 0,
     "add_badges": [],
     "ir_comment": "",
-    "review_note": "IR審査エラー: no json object",
+    "review_note": "IR審査エラー: unbalanced braces",
     "source_urls": [],
-    "reviewed_at": "2026-10-19"
+    "reviewed_at": "2026-12-03"
   },
   "5363": {
     "review_status": "neutral",
@@ -264,7 +264,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-11-30"
+    "reviewed_at": "2026-12-03"
   },
   "6743": {
     "review_status": "positive",
@@ -316,7 +316,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-11-30"
+    "reviewed_at": "2026-12-03"
   },
   "5757": {
     "review_status": "neutral",
@@ -327,7 +327,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-11-30"
+    "reviewed_at": "2026-12-03"
   },
   "6497": {
     "review_status": "positive",
@@ -419,9 +419,9 @@
     "score_adjustment": 0,
     "add_badges": [],
     "ir_comment": "",
-    "review_note": "IR審査エラー: no json object",
+    "review_note": "IR審査エラー: unbalanced braces",
     "source_urls": [],
-    "reviewed_at": "2026-10-22"
+    "reviewed_at": "2026-12-03"
   },
   "3477": {
     "review_status": "positive",
@@ -501,7 +501,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-11-30"
+    "reviewed_at": "2026-12-03"
   },
   "8747": {
     "review_status": "neutral",
@@ -639,7 +639,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-11-30"
+    "reviewed_at": "2026-12-03"
   },
   "5819": {
     "review_status": "neutral",
@@ -669,9 +669,9 @@
     "score_adjustment": 0,
     "add_badges": [],
     "ir_comment": "",
-    "review_note": "IR審査エラー: unbalanced braces",
+    "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-11-30"
+    "reviewed_at": "2026-12-03"
   },
   "8869": {
     "review_status": "neutral",
@@ -680,9 +680,9 @@
     "score_adjustment": 0,
     "add_badges": [],
     "ir_comment": "",
-    "review_note": "IR審査エラー: unbalanced braces",
+    "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-11-30"
+    "reviewed_at": "2026-12-03"
   },
   "3277": {
     "review_status": "neutral",
@@ -790,7 +790,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-11-30"
+    "reviewed_at": "2026-12-03"
   },
   "8844": {
     "review_status": "neutral",
@@ -801,7 +801,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-11-30"
+    "reviewed_at": "2026-12-03"
   },
   "9857": {
     "review_status": "positive",
@@ -922,7 +922,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-11-26"
+    "reviewed_at": "2026-12-03"
   },
   "6365": {
     "review_status": "neutral",
@@ -1013,9 +1013,9 @@
     "score_adjustment": 0,
     "add_badges": [],
     "ir_comment": "",
-    "review_note": "IR審査エラー: unbalanced braces",
+    "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-11-30"
+    "reviewed_at": "2026-12-03"
   },
   "1768": {
     "review_status": "neutral",
@@ -1037,7 +1037,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-11-19"
+    "reviewed_at": "2026-12-03"
   },
   "3321": {
     "review_status": "neutral",
@@ -1211,7 +1211,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-11-30"
+    "reviewed_at": "2026-12-03"
   },
   "9845": {
     "review_status": "neutral",
@@ -1244,7 +1244,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-11-30"
+    "reviewed_at": "2026-12-03"
   },
   "1443": {
     "review_status": "neutral",
@@ -1408,6 +1408,6 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-11-30"
+    "reviewed_at": "2026-12-03"
   }
 }
