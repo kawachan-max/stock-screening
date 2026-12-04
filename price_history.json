@@ -7179,6 +7179,96 @@
       "stock_price": 1616,
       "theoretical_price": 4335,
       "upside_percent": 168.3
+    },
+    {
+      "date": "2026-12-05",
+      "code": "9867",
+      "name": "SOLEKIA LIMITED",
+      "tab": "general",
+      "score": 67,
+      "stock_price": 7810,
+      "theoretical_price": 34644,
+      "upside_percent": 343.6
+    },
+    {
+      "date": "2026-12-05",
+      "code": "6743",
+      "name": "DAIDO SIGNAL CO",
+      "tab": "general",
+      "score": 67,
+      "stock_price": 1009,
+      "theoretical_price": 2487,
+      "upside_percent": 146.5
+    },
+    {
+      "date": "2026-12-05",
+      "code": "9647",
+      "name": "KYOWA ENGINEERING CONSULTANTS C",
+      "tab": "general",
+      "score": 67,
+      "stock_price": 5700,
+      "theoretical_price": 20279,
+      "upside_percent": 255.8
+    },
+    {
+      "date": "2026-12-05",
+      "code": "5388",
+      "name": "KUNIMINE INDUSTRIES CO",
+      "tab": "general",
+      "score": 62,
+      "stock_price": 1227,
+      "theoretical_price": 2750,
+      "upside_percent": 124.1
+    },
+    {
+      "date": "2026-12-05",
+      "code": "8891",
+      "name": "AMG HOLDINGS CO LTD",
+      "tab": "finance",
+      "score": 70,
+      "stock_price": 1917,
+      "theoretical_price": 7420,
+      "upside_percent": 287.1
+    },
+    {
+      "date": "2026-12-05",
+      "code": "5280",
+      "name": "YOSHICON CO LTD",
+      "tab": "finance",
+      "score": 68,
+      "stock_price": 1888,
+      "theoretical_price": 6740,
+      "upside_percent": 257.0
+    },
+    {
+      "date": "2026-12-05",
+      "code": "8917",
+      "name": "FIRST JUKEN CO LTD",
+      "tab": "finance",
+      "score": 62,
+      "stock_price": 1000,
+      "theoretical_price": 3164,
+      "upside_percent": 216.4
+    },
+    {
+      "date": "2026-12-05",
+      "code": "8935",
+      "name": "FJ NEXT HOLDINGS CO LTD",
+      "tab": "finance",
+      "score": 62,
+      "stock_price": 1716,
+      "theoretical_price": 7032,
+      "upside_percent": 309.8
+    },
+    {
+      "date": "2026-12-05",
+      "code": "7175",
+      "name": "IMAMURA SECURITIES CO LTD(THE)",
+      "tab": "finance",
+      "score": 60,
+      "stock_price": 1589,
+      "theoretical_price": 4335,
+      "upside_percent": 172.8
     }
   ]
 }
