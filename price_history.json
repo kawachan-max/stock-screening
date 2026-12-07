@@ -7269,6 +7269,86 @@
       "stock_price": 1589,
       "theoretical_price": 4335,
       "upside_percent": 172.8
+    },
+    {
+      "date": "2026-12-08",
+      "code": "9867",
+      "name": "SOLEKIA LIMITED",
+      "tab": "general",
+      "score": 67,
+      "stock_price": 7700,
+      "theoretical_price": 34644,
+      "upside_percent": 349.9
+    },
+    {
+      "date": "2026-12-08",
+      "code": "6743",
+      "name": "DAIDO SIGNAL CO",
+      "tab": "general",
+      "score": 67,
+      "stock_price": 996,
+      "theoretical_price": 2487,
+      "upside_percent": 149.7
+    },
+    {
+      "date": "2026-12-08",
+      "code": "5388",
+      "name": "KUNIMINE INDUSTRIES CO",
+      "tab": "general",
+      "score": 67,
+      "stock_price": 1230,
+      "theoretical_price": 2750,
+      "upside_percent": 123.6
+    },
+    {
+      "date": "2026-12-08",
+      "code": "8891",
+      "name": "AMG HOLDINGS CO LTD",
+      "tab": "finance",
+      "score": 70,
+      "stock_price": 1917,
+      "theoretical_price": 7420,
+      "upside_percent": 287.1
+    },
+    {
+      "date": "2026-12-08",
+      "code": "5280",
+      "name": "YOSHICON CO LTD",
+      "tab": "finance",
+      "score": 67,
+      "stock_price": 1866,
+      "theoretical_price": 6740,
+      "upside_percent": 261.2
+    },
+    {
+      "date": "2026-12-08",
+      "code": "8935",
+      "name": "FJ NEXT HOLDINGS CO LTD",
+      "tab": "finance",
+      "score": 63,
+      "stock_price": 1725,
+      "theoretical_price": 6940,
+      "upside_percent": 302.3
+    },
+    {
+      "date": "2026-12-08",
+      "code": "8917",
+      "name": "FIRST JUKEN CO LTD",
+      "tab": "finance",
+      "score": 61,
+      "stock_price": 995,
+      "theoretical_price": 3164,
+      "upside_percent": 218.0
+    },
+    {
+      "date": "2026-12-08",
+      "code": "7175",
+      "name": "IMAMURA SECURITIES CO LTD(THE)",
+      "tab": "finance",
+      "score": 60,
+      "stock_price": 1576,
+      "theoretical_price": 4335,
+      "upside_percent": 175.1
     }
   ]
 }
