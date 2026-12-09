@@ -7399,6 +7399,66 @@
       "stock_price": 1574,
       "theoretical_price": 4335,
       "upside_percent": 175.4
+    },
+    {
+      "date": "2026-12-10",
+      "code": "8891",
+      "name": "AMG HOLDINGS CO LTD",
+      "tab": "finance",
+      "score": 70,
+      "stock_price": 1919,
+      "theoretical_price": 7420,
+      "upside_percent": 286.7
+    },
+    {
+      "date": "2026-12-10",
+      "code": "5280",
+      "name": "YOSHICON CO LTD",
+      "tab": "finance",
+      "score": 67,
+      "stock_price": 1846,
+      "theoretical_price": 6740,
+      "upside_percent": 265.1
+    },
+    {
+      "date": "2026-12-10",
+      "code": "8935",
+      "name": "FJ NEXT HOLDINGS CO LTD",
+      "tab": "finance",
+      "score": 63,
+      "stock_price": 1715,
+      "theoretical_price": 6940,
+      "upside_percent": 304.6
+    },
+    {
+      "date": "2026-12-10",
+      "code": "8917",
+      "name": "FIRST JUKEN CO LTD",
+      "tab": "finance",
+      "score": 61,
+      "stock_price": 990,
+      "theoretical_price": 3164,
+      "upside_percent": 219.6
+    },
+    {
+      "date": "2026-12-10",
+      "code": "8747",
+      "name": "YUTAKA TRUSTY SECURITIES CO LTD",
+      "tab": "finance",
+      "score": 60,
+      "stock_price": 1475,
+      "theoretical_price": 10325,
+      "upside_percent": 600.0
+    },
+    {
+      "date": "2026-12-10",
+      "code": "7175",
+      "name": "IMAMURA SECURITIES CO LTD(THE)",
+      "tab": "finance",
+      "score": 60,
+      "stock_price": 1556,
+      "theoretical_price": 4335,
+      "upside_percent": 178.6
     }
   ]
 }
