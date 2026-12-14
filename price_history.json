@@ -7509,6 +7509,46 @@
       "stock_price": 726,
       "theoretical_price": 2253,
       "upside_percent": 210.4
+    },
+    {
+      "date": "2026-12-15",
+      "code": "8891",
+      "name": "AMG HOLDINGS CO LTD",
+      "tab": "finance",
+      "score": 70,
+      "stock_price": 1960,
+      "theoretical_price": 7420,
+      "upside_percent": 278.6
+    },
+    {
+      "date": "2026-12-15",
+      "code": "5280",
+      "name": "YOSHICON CO LTD",
+      "tab": "finance",
+      "score": 66,
+      "stock_price": 1872,
+      "theoretical_price": 6740,
+      "upside_percent": 260.0
+    },
+    {
+      "date": "2026-12-15",
+      "code": "8917",
+      "name": "FIRST JUKEN CO LTD",
+      "tab": "finance",
+      "score": 63,
+      "stock_price": 1000,
+      "theoretical_price": 3164,
+      "upside_percent": 216.4
+    },
+    {
+      "date": "2026-12-15",
+      "code": "8935",
+      "name": "FJ NEXT HOLDINGS CO LTD",
+      "tab": "finance",
+      "score": 61,
+      "stock_price": 1713,
+      "theoretical_price": 6940,
+      "upside_percent": 305.1
     }
   ]
 }
