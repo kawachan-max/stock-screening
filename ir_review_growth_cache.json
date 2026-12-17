@@ -108,7 +108,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-14"
+    "reviewed_at": "2026-12-17"
   },
   "8935": {
     "review_status": "neutral",
@@ -117,9 +117,9 @@
     "score_adjustment": 0,
     "add_badges": [],
     "ir_comment": "",
-    "review_note": "IR審査エラー: unbalanced braces",
+    "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-14"
+    "reviewed_at": "2026-12-17"
   },
   "3293": {
     "review_status": "neutral",
@@ -127,15 +127,10 @@
     "risks_found": [],
     "score_adjustment": 0,
     "add_badges": [],
-    "ir_comment": "直近半年は自社株買い・増配・上方修正・MBO等の発表なし。2026年8月(1Q)・11月(2Q)決算は前年比増益で着地し通期計画は据え置き。配当は35円で据え置き継続。2026年2月の下方修正は半年超前のため対象外。",
-    "review_note": "半年以内の明確なカタリスト・リスク開示は確認できず。業績は回復基調だが通期計画は据え置きで様子見。",
-    "source_urls": [
-      "https://kabutan.jp/stock/news/?code=3293&nmode=3&page=1",
-      "https://kabutan.jp/stock/news?code=3293&b=k202611130170",
-      "https://finance.yahoo.co.jp/quote/3293.T/financials",
-      "https://irbank.net/3293/ir"
-    ],
-    "reviewed_at": "2026-11-30"
+    "ir_comment": "",
+    "review_note": "IR審査エラー: no json object",
+    "source_urls": [],
+    "reviewed_at": "2026-12-17"
   },
   "8135": {
     "review_status": "neutral",
@@ -195,7 +190,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-14"
+    "reviewed_at": "2026-12-17"
   },
   "3388": {
     "review_status": "neutral",
@@ -243,7 +238,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-09-17"
+    "reviewed_at": "2026-12-17"
   },
   "4231": {
     "review_status": "neutral",
@@ -265,7 +260,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-10"
+    "reviewed_at": "2026-12-17"
   },
   "6743": {
     "review_status": "positive",
@@ -426,15 +421,32 @@
     "reviewed_at": "2026-11-12"
   },
   "8904": {
-    "review_status": "neutral",
-    "catalysts_found": [],
-    "risks_found": [],
-    "score_adjustment": 0,
-    "add_badges": [],
-    "ir_comment": "",
-    "review_note": "IR審査エラー: unbalanced braces",
-    "source_urls": [],
-    "reviewed_at": "2026-12-14"
+    "review_status": "positive",
+    "catalysts_found": [
+      "自社株買い発表(2026/10/13):発行済株式(自己株式除く)の2.41%・35万株、取得価額上限3億円、取得期間2026/10/14〜2027/1/29",
+      "2026年8月期決算は経常利益+49.7%、純利益+87.7%の大幅増益で着地",
+      "2027年8月期(27/8期)も経常利益+5.0%の増益見通しを発表",
+      "配当は年38円(中間19円・期末19円)を継続、予想配当利回り約4.6%を維持"
+    ],
+    "risks_found": [
+      "ROEは2.28%(前期実績)と低水準でPBR0.41倍の資本効率改善は道半ば",
+      "配当性向は85.6%と高水準であり、増配余地は限定的",
+      "住宅・不動産市況(資材高騰・金利動向)による需要変動リスクは残存"
+    ],
+    "score_adjustment": 4,
+    "add_badges": [
+      "⬆️自社株買い"
+    ],
+    "ir_comment": "2026/10/13に自社株買い(上限3億円・発行済株式2.41%)を決議。2026年8月期は経常+49.7%・純利益+87.7%の増益着地、27年8月期も5%増益計画。配当は38円を継続で安定配当方針を維持。",
+    "review_note": "自社株買い発表と大幅増益着地はプラス材料。ただしROE・PBRは依然低水準で資本効率改善は途上。",
+    "source_urls": [
+      "https://www.release.tdnet.info/inbs/140120261006546516.pdf",
+      "https://irbank.net/8904",
+      "https://irbank.net/8904/ir",
+      "https://kabutan.jp/stock/news?code=8904&b=k202610130012",
+      "https://finance.yahoo.co.jp/quote/8904.T/financials"
+    ],
+    "reviewed_at": "2026-12-17"
   },
   "3477": {
     "review_status": "positive",
@@ -514,7 +526,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-14"
+    "reviewed_at": "2026-12-17"
   },
   "8747": {
     "review_status": "neutral",
@@ -525,7 +537,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-14"
+    "reviewed_at": "2026-12-17"
   },
   "8150": {
     "review_status": "neutral",
@@ -641,7 +653,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-14"
+    "reviewed_at": "2026-12-17"
   },
   "7192": {
     "review_status": "neutral",
@@ -652,7 +664,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-14"
+    "reviewed_at": "2026-12-17"
   },
   "5819": {
     "review_status": "neutral",
@@ -684,7 +696,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-14"
+    "reviewed_at": "2026-12-17"
   },
   "8869": {
     "review_status": "neutral",
@@ -695,7 +707,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-14"
+    "reviewed_at": "2026-12-17"
   },
   "3277": {
     "review_status": "neutral",
@@ -812,9 +824,9 @@
     "score_adjustment": 0,
     "add_badges": [],
     "ir_comment": "",
-    "review_note": "IR審査エラー: no json object",
+    "review_note": "IR審査エラー: unbalanced braces",
     "source_urls": [],
-    "reviewed_at": "2026-12-14"
+    "reviewed_at": "2026-12-17"
   },
   "9857": {
     "review_status": "neutral",
@@ -825,7 +837,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-14"
+    "reviewed_at": "2026-12-17"
   },
   "4925": {
     "review_status": "neutral",
@@ -885,7 +897,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-14"
+    "reviewed_at": "2026-12-17"
   },
   "3932": {
     "review_status": "neutral",
@@ -1038,15 +1050,31 @@
     "reviewed_at": "2026-12-03"
   },
   "3321": {
-    "review_status": "neutral",
-    "catalysts_found": [],
-    "risks_found": [],
-    "score_adjustment": 0,
-    "add_badges": [],
-    "ir_comment": "",
-    "review_note": "IR審査エラー: no json object",
-    "source_urls": [],
-    "reviewed_at": "2026-10-15"
+    "review_status": "positive",
+    "catalysts_found": [
+      "2026年11月20日、2027年5月期の連結経常利益予想を27億円から34億円へ25.9%上方修正し、2期連続の最高益更新見通しを発表",
+      "同日、年間配当予想を従来計画の70円から90円（前期80円）へ増額修正（20円の大幅増配）",
+      "2026年3月にも経常利益を16%上方修正し、配当を70円→80円に増額するなど、直近1年間で複数回の業績・配当上方修正を実施",
+      "自動車分野の販売拡大や産業機器分野のEMS（電子機器受託生産）受注の堅調、円安効果が業績を牽引"
+    ],
+    "risks_found": [
+      "一部特需や円安効果など一過性要因が上振れに寄与しており、次期以降の反動減には留意が必要"
+    ],
+    "score_adjustment": 8,
+    "add_badges": [
+      "⬆️上方修正",
+      "⬆️増配発表"
+    ],
+    "ir_comment": "2026年11月20日、27年5月期の経常利益予想を25.9%上方修正（27億→34億円）し2期連続最高益を見込む。年間配当も70円→90円（前期80円）に増額修正。自動車・EMS分野の受注堅調と円安が追い風。",
+    "review_note": "直近で上方修正・増配を連続発表する好材料が続く。一部特需要因もあり持続性は今後の決算で要確認。",
+    "source_urls": [
+      "https://www.mitachi.co.jp/",
+      "https://kabutan.jp/news/?b=k202611200005",
+      "https://s.kabutan.jp/news/n202611201489/",
+      "https://kabutan.jp/news/marketnews/?b=n202611240307",
+      "https://s.kabutan.jp/news/k202603190014/"
+    ],
+    "reviewed_at": "2026-12-17"
   },
   "3710": {
     "review_status": "positive",
@@ -1126,15 +1154,29 @@
     "reviewed_at": "2026-09-10"
   },
   "6907": {
-    "review_status": "neutral",
-    "catalysts_found": [],
-    "risks_found": [],
-    "score_adjustment": 0,
-    "add_badges": [],
-    "ir_comment": "",
-    "review_note": "IR審査エラー: no json object",
-    "source_urls": [],
-    "reviewed_at": "2026-12-07"
+    "review_status": "positive",
+    "catalysts_found": [
+      "2026年8月7日発表：2027年3月期通期業績予想を上方修正（経常利益を3.8億円→5.3億円へ39.0%上方修正、前期比24.7%増益見通し）。半導体・電子部品向けAI関連投資拡大が背景。",
+      "2026年11月6日発表：2027年3月期第2四半期累計決算で経常利益が前年同期比28.6%増の3.8億円となり、直近の上方修正後予想（3億円）も上回って着地。",
+      "2025年11月7日発表：2026年3月期通期経常利益予想を49%上方修正（受注想定超過・原価低減効果）。"
+    ],
+    "risks_found": [
+      "配当は2025年3月期に続き無配継続で、2026年3月期・2027年3月期とも現時点で無配方針（復配時期は未確定）。",
+      "直近半年以内でのジオマテック自身による自社株買い発表・大株主変動・MBO/TOB情報は確認できず、株主還元強化策は限定的。"
+    ],
+    "score_adjustment": 5,
+    "add_badges": [
+      "⬆️上方修正"
+    ],
+    "ir_comment": "2026年8月に通期経常利益を39%上方修正、11月の中間決算でも経常利益28.6%増益で上振れ着地。AI・半導体関連投資拡大が追い風だが、配当は無配継続中。",
+    "review_note": "直近半年で複数回の上方修正を確認。業績モメンタムは良好だが無配当継続、自社株買い等の還元策は未発表。",
+    "source_urls": [
+      "https://www.geomatec.co.jp/ir/pdf/2026/20260807.pdf",
+      "https://www.release.tdnet.info/inbs/140120261106566806.pdf",
+      "https://www.geomatec.co.jp/ir/pdf/2025/73ki_2Q_tanshin.pdf",
+      "https://www.geomatec.co.jp/ir/stock/calendar.html"
+    ],
+    "reviewed_at": "2026-12-17"
   },
   "1758": {
     "review_status": "neutral",
@@ -1194,7 +1236,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-14"
+    "reviewed_at": "2026-12-17"
   },
   "9845": {
     "review_status": "neutral",
@@ -1331,9 +1373,9 @@
     "score_adjustment": 0,
     "add_badges": [],
     "ir_comment": "",
-    "review_note": "IR審査エラー: no json object",
+    "review_note": "IR審査エラー: unbalanced braces",
     "source_urls": [],
-    "reviewed_at": "2026-11-19"
+    "reviewed_at": "2026-12-17"
   },
   "4809": {
     "review_status": "neutral",
@@ -1353,9 +1395,9 @@
     "score_adjustment": 0,
     "add_badges": [],
     "ir_comment": "",
-    "review_note": "IR審査エラー: unbalanced braces",
+    "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-14"
+    "reviewed_at": "2026-12-17"
   },
   "8772": {
     "review_status": "neutral",
@@ -1377,7 +1419,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: unbalanced braces",
     "source_urls": [],
-    "reviewed_at": "2026-12-14"
+    "reviewed_at": "2026-12-17"
   },
   "8742": {
     "review_status": "neutral",
