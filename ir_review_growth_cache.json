@@ -25,32 +25,15 @@
     "reviewed_at": "2026-05-21"
   },
   "8152": {
-    "review_status": "positive",
-    "catalysts_found": [
-      "2026年9月30日、プラズマ装置製造・販売事業を新設子会社として取得するM&Aを実施し、事業シナジー創出・収益基盤強化を目指す成長戦略を推進",
-      "2027年3月期第2四半期累計（2026年11月11日発表）は経常利益が前年同期比45.2%増となり、通期計画に対する進捗率51.9%と順調に推移。7-9月期単独でも経常利益55.8%増と利益率が改善",
-      "2026年3月期本決算（2026年5月15日発表）は期初計画(経常26.7億円)を上回る27.1億円で着地し、3期連続で過去最高益を更新する見通し"
-    ],
-    "risks_found": [
-      "2027年3月期の配当予想は期末一括100円で前期と同額据え置き、増配の発表なし（直近Q1・Q2決算でも据え置きを明言）",
-      "直近半年以内に自社株買いの新規発表は確認されず、PBR0.49〜0.59倍前後の低評価が継続",
-      "業績は大幅増益基調だが、通期計画自体は据え置かれており正式な上方修正発表はまだ行われていない"
-    ],
-    "score_adjustment": 2,
-    "add_badges": [
-      "⬆️還元強化"
-    ],
-    "ir_comment": "2026年9月にプラズマ装置事業を子会社化するM&Aを実施し成長戦略を推進。2027年3月期上期は経常利益45%増と好調で通期進捗率51.9%。ただし配当は100円据え置き、自社株買いの新規発表なし。",
-    "review_note": "M&Aによる成長投資と利益成長は評価できるが、増配・自社株買い等の直接的な株主還元強化策は確認されず。",
-    "source_urls": [
-      "https://www.somar.co.jp/ir/",
-      "https://www.somar.co.jp/upload/ir/2DRXB97-ir_file.pdf",
-      "https://kabutan.jp/stock/news?code=8152&b=k202611110108",
-      "https://kabutan.jp/stock/news?code=8152&b=k202605150204",
-      "https://finance.yahoo.co.jp/quote/8152.T/financials",
-      "https://kabuyoho.jp/reportDps?bcode=8152"
-    ],
-    "reviewed_at": "2026-11-26"
+    "review_status": "neutral",
+    "catalysts_found": [],
+    "risks_found": [],
+    "score_adjustment": 0,
+    "add_badges": [],
+    "ir_comment": "",
+    "review_note": "IR審査エラー: no json object",
+    "source_urls": [],
+    "reviewed_at": "2026-12-21"
   },
   "8917": {
     "review_status": "neutral",
@@ -108,18 +91,36 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-17"
+    "reviewed_at": "2026-12-21"
   },
   "8935": {
-    "review_status": "neutral",
-    "catalysts_found": [],
-    "risks_found": [],
-    "score_adjustment": 0,
-    "add_badges": [],
-    "ir_comment": "",
-    "review_note": "IR審査エラー: no json object",
-    "source_urls": [],
-    "reviewed_at": "2026-12-17"
+    "review_status": "positive",
+    "catalysts_found": [
+      "2027年3月期中間決算（26/11/6発表）で中間純利益が前年同期比49.4%増の55.04億円となり、中間期として過去最高業績を更新",
+      "2027年3月期の年間配当予想は80円（中間40円・期末40円）で、前期の特別配当込み66円から増配となる見通し（累進配当方針を継続）",
+      "2027年3月期第1四半期（26/7/31発表）も売上高+27.8%、営業利益+88.0%と大幅増収増益で通期計画に対する進捗順調",
+      "自己資本比率が72.5%（前期末71.2%）に上昇するなど財務健全性が向上し、低PER・低PBRに対する株主還元姿勢の継続が評価材料"
+    ],
+    "risks_found": [
+      "直近6か月以内に新たな自社株買いの発表は確認されず、株主還元は配当中心にとどまる",
+      "主力の資産運用型マンション販売は底堅いが、建設コスト上昇や金利動向など不動産市況変化が収益に影響するリスクは残存",
+      "大型の業績上方修正は26年2月・4月に実施済みで、直近(7月・11月発表分)は据え置きとなっており、新規のサプライズ材料はやや乏しい"
+    ],
+    "score_adjustment": 5,
+    "add_badges": [
+      "⬆️増配発表",
+      "⬆️還元強化"
+    ],
+    "ir_comment": "2027年3月期は中間期・1Qともに大幅増収増益で過去最高を更新。年間配当は前期比増配の80円を予定し累進配当方針を継続。直期の業績予想は据え置きだが進捗は堅調。自社株買いの新規発表は確認されず。",
+    "review_note": "中間期最高益・大幅増配を確認。上方修正は半年超前のため直近カタリストはやや限定的。",
+    "source_urls": [
+      "https://www.fjnext-hd.co.jp/ir/library/tanshin.html",
+      "https://www.nikkei.com/nkd/company/kigyo/?scode=8935",
+      "https://finance.yahoo.co.jp/quote/8935.T/disclosure",
+      "https://www.zaikei.co.jp/article/20261109/876720.html",
+      "https://diamond.jp/zai/articles/-/1075177"
+    ],
+    "reviewed_at": "2026-12-21"
   },
   "3293": {
     "review_status": "neutral",
@@ -130,7 +131,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-17"
+    "reviewed_at": "2026-12-21"
   },
   "8135": {
     "review_status": "neutral",
@@ -188,9 +189,9 @@
     "score_adjustment": 0,
     "add_badges": [],
     "ir_comment": "",
-    "review_note": "IR審査エラー: no json object",
+    "review_note": "IR審査エラー: unbalanced braces",
     "source_urls": [],
-    "reviewed_at": "2026-12-17"
+    "reviewed_at": "2026-12-21"
   },
   "3388": {
     "review_status": "neutral",
@@ -227,7 +228,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-10"
+    "reviewed_at": "2026-12-21"
   },
   "5363": {
     "review_status": "neutral",
@@ -260,7 +261,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-17"
+    "reviewed_at": "2026-12-21"
   },
   "6743": {
     "review_status": "positive",
@@ -333,7 +334,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-07"
+    "reviewed_at": "2026-12-21"
   },
   "6497": {
     "review_status": "positive",
@@ -526,7 +527,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-17"
+    "reviewed_at": "2026-12-21"
   },
   "8747": {
     "review_status": "neutral",
@@ -609,7 +610,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-07"
+    "reviewed_at": "2026-12-21"
   },
   "8138": {
     "review_status": "neutral",
@@ -631,7 +632,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-07"
+    "reviewed_at": "2026-12-21"
   },
   "8864": {
     "review_status": "neutral",
@@ -651,9 +652,9 @@
     "score_adjustment": 0,
     "add_badges": [],
     "ir_comment": "",
-    "review_note": "IR審査エラー: no json object",
+    "review_note": "IR審査エラー: unbalanced braces",
     "source_urls": [],
-    "reviewed_at": "2026-12-17"
+    "reviewed_at": "2026-12-21"
   },
   "7192": {
     "review_status": "neutral",
@@ -664,7 +665,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-17"
+    "reviewed_at": "2026-12-21"
   },
   "5819": {
     "review_status": "neutral",
@@ -696,7 +697,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-17"
+    "reviewed_at": "2026-12-21"
   },
   "8869": {
     "review_status": "neutral",
@@ -705,9 +706,9 @@
     "score_adjustment": 0,
     "add_badges": [],
     "ir_comment": "",
-    "review_note": "IR審査エラー: no json object",
+    "review_note": "IR審査エラー: unbalanced braces",
     "source_urls": [],
-    "reviewed_at": "2026-12-17"
+    "reviewed_at": "2026-12-21"
   },
   "3277": {
     "review_status": "neutral",
@@ -824,9 +825,9 @@
     "score_adjustment": 0,
     "add_badges": [],
     "ir_comment": "",
-    "review_note": "IR審査エラー: unbalanced braces",
+    "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-17"
+    "reviewed_at": "2026-12-21"
   },
   "9857": {
     "review_status": "neutral",
@@ -1236,7 +1237,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-17"
+    "reviewed_at": "2026-12-21"
   },
   "9845": {
     "review_status": "neutral",
@@ -1267,9 +1268,9 @@
     "score_adjustment": 0,
     "add_badges": [],
     "ir_comment": "",
-    "review_note": "IR審査エラー: unbalanced braces",
+    "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-14"
+    "reviewed_at": "2026-12-21"
   },
   "1443": {
     "review_status": "neutral",
@@ -1367,15 +1368,32 @@
     "reviewed_at": "2026-12-07"
   },
   "7937": {
-    "review_status": "neutral",
-    "catalysts_found": [],
-    "risks_found": [],
-    "score_adjustment": 0,
-    "add_badges": [],
-    "ir_comment": "",
-    "review_note": "IR審査エラー: unbalanced braces",
-    "source_urls": [],
-    "reviewed_at": "2026-12-17"
+    "review_status": "positive",
+    "catalysts_found": [
+      "2026年10月13日、27年3月期の中間配当を45円→50円に5円増額修正し、年間配当予想を120円（前期115円）に引き上げ",
+      "過去数年で配当が30円→40円→60円→80円→115円→120円と継続増配しており、株主還元姿勢を強化",
+      "2026年3月期は決算発表の都度（25年11月・26年2月・26年5月）経常利益を複数回にわたり上方修正し、最終的に前期比2.2倍の経常増益を達成"
+    ],
+    "risks_found": [
+      "27年3月期（今期）の会社計画は売上高▲11.1%、営業利益▲23.7%、経常利益▲22.2%と前期比で大幅減益予想であり、前期の大幅増益が地金（金）相場高騰による一過性の要因を含んでいた可能性",
+      "直近半年以内の自社株買い発表、MBO/TOB、不祥事・訴訟、大株主変動に関する新規開示は確認できず"
+    ],
+    "score_adjustment": 3,
+    "add_badges": [
+      "⬆️増配発表",
+      "⬆️還元強化",
+      "⚠️一過性"
+    ],
+    "ir_comment": "2026年10月13日に27年3月期中間配当を45円→50円へ増額修正し、年間配当予想を120円（前期115円）に引き上げ。3期連続増配で株主還元姿勢を強化。ただし前期は地金相場高騰等による一過性増益要因があり、今期計画は売上・利益とも前期比減益見通し。",
+    "review_note": "直近半年で増配修正を発表し株主還元姿勢を強化。一方、前期増益は地金高騰による一過性要因含みで今期は減益計画。",
+    "source_urls": [
+      "https://kabutan.jp/news/marketnews/?b=k202610130001",
+      "https://kabutan.jp/stock/news?code=7937&b=k202605080049",
+      "https://kabutan.jp/news/marketnews/?b=k202511070067",
+      "https://kabutan.jp/news/?b=k202602060055",
+      "https://kabuyoho.jp/reportDps?bcode=7937"
+    ],
+    "reviewed_at": "2026-12-21"
   },
   "4809": {
     "review_status": "neutral",
@@ -1395,9 +1413,9 @@
     "score_adjustment": 0,
     "add_badges": [],
     "ir_comment": "",
-    "review_note": "IR審査エラー: no json object",
+    "review_note": "IR審査エラー: unbalanced braces",
     "source_urls": [],
-    "reviewed_at": "2026-12-17"
+    "reviewed_at": "2026-12-21"
   },
   "8772": {
     "review_status": "neutral",
@@ -1419,7 +1437,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: unbalanced braces",
     "source_urls": [],
-    "reviewed_at": "2026-12-17"
+    "reviewed_at": "2026-12-21"
   },
   "8742": {
     "review_status": "neutral",
@@ -1441,6 +1459,6 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-14"
+    "reviewed_at": "2026-12-21"
   }
 }
