@@ -7666,9 +7666,9 @@
       "name": "KYOWA ENGINEERING CONSULTANTS C",
       "tab": "general",
       "score": 71,
-      "stock_price": 5740,
+      "stock_price": 5720,
       "theoretical_price": 20279,
-      "upside_percent": 253.3
+      "upside_percent": 254.5
     },
     {
       "date": "2026-12-22",
@@ -7686,9 +7686,9 @@
       "name": "DAIDO SIGNAL CO",
       "tab": "general",
       "score": 67,
-      "stock_price": 1052,
+      "stock_price": 1059,
       "theoretical_price": 2496,
-      "upside_percent": 137.2
+      "upside_percent": 135.7
     },
     {
       "date": "2026-12-22",
@@ -7696,9 +7696,9 @@
       "name": "AMG HOLDINGS CO LTD",
       "tab": "finance",
       "score": 71,
-      "stock_price": 2071,
+      "stock_price": 2088,
       "theoretical_price": 7420,
-      "upside_percent": 258.3
+      "upside_percent": 255.4
     },
     {
       "date": "2026-12-22",
@@ -7706,9 +7706,9 @@
       "name": "YOSHICON CO LTD",
       "tab": "finance",
       "score": 66,
-      "stock_price": 1966,
+      "stock_price": 1992,
       "theoretical_price": 6740,
-      "upside_percent": 242.8
+      "upside_percent": 238.3
     },
     {
       "date": "2026-12-22",
@@ -7716,9 +7716,9 @@
       "name": "FJ NEXT HOLDINGS CO LTD",
       "tab": "finance",
       "score": 65,
-      "stock_price": 1697,
+      "stock_price": 1722,
       "theoretical_price": 6940,
-      "upside_percent": 308.9
+      "upside_percent": 303.0
     },
     {
       "date": "2026-12-22",
@@ -7726,9 +7726,9 @@
       "name": "FIRST JUKEN CO LTD",
       "tab": "finance",
       "score": 62,
-      "stock_price": 999,
+      "stock_price": 1003,
       "theoretical_price": 3190,
-      "upside_percent": 219.3
+      "upside_percent": 218.0
     },
     {
       "date": "2026-12-22",
@@ -7736,9 +7736,9 @@
       "name": "IMAMURA SECURITIES CO LTD(THE)",
       "tab": "finance",
       "score": 60,
-      "stock_price": 1603,
-      "theoretical_price": 4335,
-      "upside_percent": 170.4
+      "stock_price": 1640,
+      "theoretical_price": 4310,
+      "upside_percent": 162.8
     }
   ]
 }
