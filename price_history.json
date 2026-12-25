@@ -7822,26 +7822,6 @@
     },
     {
       "date": "2026-12-25",
-      "code": "9867",
-      "name": "SOLEKIA LIMITED",
-      "tab": "general",
-      "score": 67,
-      "stock_price": 7760,
-      "theoretical_price": 34644,
-      "upside_percent": 346.4
-    },
-    {
-      "date": "2026-12-25",
-      "code": "6743",
-      "name": "DAIDO SIGNAL CO",
-      "tab": "general",
-      "score": 64,
-      "stock_price": 1069,
-      "theoretical_price": 2496,
-      "upside_percent": 133.5
-    },
-    {
-      "date": "2026-12-25",
       "code": "5757",
       "name": "CK SAN-ETSU CO LTD",
       "tab": "general",
@@ -7852,13 +7832,33 @@
     },
     {
       "date": "2026-12-25",
-      "code": "8891",
-      "name": "AMG HOLDINGS CO LTD",
+      "code": "8844",
+      "name": "COSMOS INITIA CO",
       "tab": "finance",
-      "score": 70,
-      "stock_price": 2177,
-      "theoretical_price": 7420,
-      "upside_percent": 240.8
+      "score": 60,
+      "stock_price": 1033,
+      "theoretical_price": 2916,
+      "upside_percent": 182.3
+    },
+    {
+      "date": "2026-12-25",
+      "code": "9867",
+      "name": "SOLEKIA LIMITED",
+      "tab": "general",
+      "score": 67,
+      "stock_price": 7730,
+      "theoretical_price": 34644,
+      "upside_percent": 348.2
+    },
+    {
+      "date": "2026-12-25",
+      "code": "6743",
+      "name": "DAIDO SIGNAL CO",
+      "tab": "general",
+      "score": 67,
+      "stock_price": 1042,
+      "theoretical_price": 2487,
+      "upside_percent": 138.6
     },
     {
       "date": "2026-12-25",
@@ -7866,9 +7866,9 @@
       "name": "YOSHICON CO LTD",
       "tab": "finance",
       "score": 67,
-      "stock_price": 1976,
-      "theoretical_price": 6740,
-      "upside_percent": 241.1
+      "stock_price": 1994,
+      "theoretical_price": 6795,
+      "upside_percent": 240.8
     },
     {
       "date": "2026-12-25",
@@ -7886,19 +7886,19 @@
       "name": "FIRST JUKEN CO LTD",
       "tab": "finance",
       "score": 62,
-      "stock_price": 1004,
-      "theoretical_price": 3190,
-      "upside_percent": 217.7
+      "stock_price": 1001,
+      "theoretical_price": 3192,
+      "upside_percent": 218.9
     },
     {
       "date": "2026-12-25",
-      "code": "8844",
-      "name": "COSMOS INITIA CO",
+      "code": "8891",
+      "name": "AMG HOLDINGS CO LTD",
       "tab": "finance",
       "score": 60,
-      "stock_price": 1033,
-      "theoretical_price": 2916,
-      "upside_percent": 182.3
+      "stock_price": 2245,
+      "theoretical_price": 7420,
+      "upside_percent": 230.5
     },
     {
       "date": "2026-12-25",
@@ -7906,9 +7906,9 @@
       "name": "IMAMURA SECURITIES CO LTD(THE)",
       "tab": "finance",
       "score": 60,
-      "stock_price": 1672,
-      "theoretical_price": 4310,
-      "upside_percent": 157.8
+      "stock_price": 1652,
+      "theoretical_price": 4335,
+      "upside_percent": 162.4
     }
   ]
 }
