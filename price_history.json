@@ -7909,6 +7909,76 @@
       "stock_price": 1652,
       "theoretical_price": 4335,
       "upside_percent": 162.4
+    },
+    {
+      "date": "2026-12-29",
+      "code": "9867",
+      "name": "SOLEKIA LIMITED",
+      "tab": "general",
+      "score": 67,
+      "stock_price": 8070,
+      "theoretical_price": 34644,
+      "upside_percent": 329.3
+    },
+    {
+      "date": "2026-12-29",
+      "code": "6743",
+      "name": "DAIDO SIGNAL CO",
+      "tab": "general",
+      "score": 63,
+      "stock_price": 1115,
+      "theoretical_price": 2487,
+      "upside_percent": 123.0
+    },
+    {
+      "date": "2026-12-29",
+      "code": "5280",
+      "name": "YOSHICON CO LTD",
+      "tab": "finance",
+      "score": 67,
+      "stock_price": 1998,
+      "theoretical_price": 6740,
+      "upside_percent": 237.3
+    },
+    {
+      "date": "2026-12-29",
+      "code": "8935",
+      "name": "FJ NEXT HOLDINGS CO LTD",
+      "tab": "finance",
+      "score": 65,
+      "stock_price": 1769,
+      "theoretical_price": 6940,
+      "upside_percent": 292.3
+    },
+    {
+      "date": "2026-12-29",
+      "code": "8917",
+      "name": "FIRST JUKEN CO LTD",
+      "tab": "finance",
+      "score": 62,
+      "stock_price": 1007,
+      "theoretical_price": 3192,
+      "upside_percent": 217.0
+    },
+    {
+      "date": "2026-12-29",
+      "code": "8891",
+      "name": "AMG HOLDINGS CO LTD",
+      "tab": "finance",
+      "score": 60,
+      "stock_price": 2377,
+      "theoretical_price": 7420,
+      "upside_percent": 212.2
+    },
+    {
+      "date": "2026-12-29",
+      "code": "7175",
+      "name": "IMAMURA SECURITIES CO LTD(THE)",
+      "tab": "finance",
+      "score": 60,
+      "stock_price": 1639,
+      "theoretical_price": 4335,
+      "upside_percent": 164.5
     }
   ]
 }

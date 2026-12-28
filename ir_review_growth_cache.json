@@ -33,7 +33,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-24"
+    "reviewed_at": "2026-12-28"
   },
   "8917": {
     "review_status": "neutral",
@@ -42,9 +42,9 @@
     "score_adjustment": 0,
     "add_badges": [],
     "ir_comment": "",
-    "review_note": "IR審査エラー: no json object",
+    "review_note": "IR審査エラー: unbalanced braces",
     "source_urls": [],
-    "reviewed_at": "2026-12-24"
+    "reviewed_at": "2026-12-28"
   },
   "5280": {
     "review_status": "positive",
@@ -85,7 +85,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-24"
+    "reviewed_at": "2026-12-28"
   },
   "8935": {
     "review_status": "positive",
@@ -125,7 +125,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-24"
+    "reviewed_at": "2026-12-28"
   },
   "8135": {
     "review_status": "neutral",
@@ -189,7 +189,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-24"
+    "reviewed_at": "2026-12-28"
   },
   "3388": {
     "review_status": "neutral",
@@ -259,32 +259,18 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-21"
+    "reviewed_at": "2026-12-28"
   },
   "6743": {
-    "review_status": "positive",
-    "catalysts_found": [
-      "自己株式の取得(上限210万株)及び260万株の消却を決議(2026年8月)",
-      "2027年3月期第2四半期決算で通期経常利益を19億円→23.1億円に21.6%上方修正(2026年11月6日発表)",
-      "上方修正に伴い期末配当を36円→38円に増額修正(前期35円から連続増配)",
-      "政策保有株式売却等による財務基盤強化・株主還元充実の方針継続"
-    ],
+    "review_status": "neutral",
+    "catalysts_found": [],
     "risks_found": [],
-    "score_adjustment": 12,
-    "add_badges": [
-      "⬆️自社株買い",
-      "⬆️増配発表",
-      "⬆️上方修正"
-    ],
-    "ir_comment": "2026年11月6日発表の27年3月期上期決算で経常利益44.4%増と好調。通期経常利益予想を21.6%上方修正し、期末配当も36円→38円に増額。8月には自己株式210万株取得・260万株消却も実施済み。株主還元強化の動きが続く。",
-    "review_note": "直近半年で上方修正・増配・自社株買いが重なり株主還元姿勢が明確に強化されている。",
-    "source_urls": [
-      "https://www.daido-signal.co.jp/financial/disclosure.html",
-      "https://www.release.tdnet.info/inbs/140120261104564411.pdf",
-      "https://kabutan.jp/news/?b=k202611060257",
-      "https://finance.yahoo.co.jp/quote/6743.T/financials"
-    ],
-    "reviewed_at": "2026-12-10"
+    "score_adjustment": 0,
+    "add_badges": [],
+    "ir_comment": "",
+    "review_note": "IR審査エラー: no json object",
+    "source_urls": [],
+    "reviewed_at": "2026-12-28"
   },
   "7538": {
     "review_status": "neutral",
@@ -299,29 +285,14 @@
   },
   "9867": {
     "review_status": "neutral",
-    "catalysts_found": [
-      "2026年8月7日発表の1Q(4-6月)決算で経常利益15%増益で着地",
-      "2026年5月8日発表で前期(2026年3月期)配当を65円→70円に増額し、今期も70円を維持する方針（期初時点の情報）"
-    ],
-    "risks_found": [
-      "2026年11月6日発表の上期(4-9月)決算で経常利益が前年同期比15.8%減。前期はWindows 10更新特需等で過去最高益を更新した反動とみられ、一過性要因の反落リスク",
-      "下期(10-3月)も前年同期比12%超の減益が試算されており、通期計画(経常22.9億円、前期比13.6%減)の下振れ余地に留意が必要"
-    ],
-    "score_adjustment": -3,
-    "add_badges": [
-      "⚠️一過性"
-    ],
-    "ir_comment": "前期は増収増益・最高益更新で配当を65円→70円に増額したが、今期は前期特需の反動で経常減益計画。上期実績も前年比16%減益となり通期計画(据え置き)の達成に下振れリスクがある。自社株買いや大型株主変動の新規発表は確認されず。",
-    "review_note": "前期最高益・増配も今期は特需反動で減益計画。上期実績も16%減益と一過性リスクに留意。",
-    "source_urls": [
-      "https://kabutan.jp/stock/news?code=9867&b=k202605080078",
-      "https://kabutan.jp/stock/news?code=9867&b=k202511070117",
-      "https://kabutan.jp/stock/news?code=9867&b=k202611060074",
-      "https://kabutan.jp/stock/news?code=9867&nmode=1",
-      "https://kabutan.jp/stock/holder?code=9867&tab=0",
-      "https://finance.yahoo.co.jp/quote/9867.T/dividend"
-    ],
-    "reviewed_at": "2026-12-10"
+    "catalysts_found": [],
+    "risks_found": [],
+    "score_adjustment": 0,
+    "add_badges": [],
+    "ir_comment": "",
+    "review_note": "IR審査エラー: no json object",
+    "source_urls": [],
+    "reviewed_at": "2026-12-28"
   },
   "5757": {
     "review_status": "neutral",
@@ -330,9 +301,9 @@
     "score_adjustment": 0,
     "add_badges": [],
     "ir_comment": "",
-    "review_note": "IR審査エラー: no json object",
+    "review_note": "IR審査エラー: unbalanced braces",
     "source_urls": [],
-    "reviewed_at": "2026-12-24"
+    "reviewed_at": "2026-12-28"
   },
   "6497": {
     "review_status": "positive",
@@ -522,9 +493,9 @@
     "score_adjustment": 0,
     "add_badges": [],
     "ir_comment": "",
-    "review_note": "IR審査エラー: no json object",
+    "review_note": "IR審査エラー: unbalanced braces",
     "source_urls": [],
-    "reviewed_at": "2026-12-24"
+    "reviewed_at": "2026-12-28"
   },
   "8747": {
     "review_status": "neutral",
@@ -605,9 +576,9 @@
     "score_adjustment": 0,
     "add_badges": [],
     "ir_comment": "",
-    "review_note": "IR審査エラー: no json object",
+    "review_note": "IR審査エラー: unbalanced braces",
     "source_urls": [],
-    "reviewed_at": "2026-12-24"
+    "reviewed_at": "2026-12-28"
   },
   "8138": {
     "review_status": "neutral",
@@ -651,7 +622,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-24"
+    "reviewed_at": "2026-12-28"
   },
   "7192": {
     "review_status": "neutral",
@@ -662,7 +633,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-24"
+    "reviewed_at": "2026-12-28"
   },
   "5819": {
     "review_status": "neutral",
@@ -673,7 +644,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-24"
+    "reviewed_at": "2026-12-28"
   },
   "8046": {
     "review_status": "neutral",
@@ -693,9 +664,9 @@
     "score_adjustment": 0,
     "add_badges": [],
     "ir_comment": "",
-    "review_note": "IR審査エラー: unbalanced braces",
+    "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-24"
+    "reviewed_at": "2026-12-28"
   },
   "3277": {
     "review_status": "neutral",
@@ -704,9 +675,9 @@
     "score_adjustment": 0,
     "add_badges": [],
     "ir_comment": "",
-    "review_note": "IR審査エラー: no json object",
+    "review_note": "IR審査エラー: unbalanced braces",
     "source_urls": [],
-    "reviewed_at": "2026-12-24"
+    "reviewed_at": "2026-12-28"
   },
   "4627": {
     "review_status": "positive",
@@ -814,7 +785,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-24"
+    "reviewed_at": "2026-12-28"
   },
   "9857": {
     "review_status": "neutral",
@@ -940,7 +911,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-11-30"
+    "reviewed_at": "2026-12-28"
   },
   "8928": {
     "review_status": "neutral",
@@ -949,9 +920,9 @@
     "score_adjustment": 0,
     "add_badges": [],
     "ir_comment": "",
-    "review_note": "IR審査エラー: no json object",
+    "review_note": "IR審査エラー: unbalanced braces",
     "source_urls": [],
-    "reviewed_at": "2026-11-23"
+    "reviewed_at": "2026-12-28"
   },
   "6647": {
     "review_status": "neutral",
@@ -1013,7 +984,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-14"
+    "reviewed_at": "2026-12-28"
   },
   "1768": {
     "review_status": "neutral",
@@ -1035,7 +1006,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-24"
+    "reviewed_at": "2026-12-28"
   },
   "3321": {
     "review_status": "positive",
@@ -1224,7 +1195,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-24"
+    "reviewed_at": "2026-12-28"
   },
   "9845": {
     "review_status": "neutral",
@@ -1257,7 +1228,7 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-24"
+    "reviewed_at": "2026-12-28"
   },
   "1443": {
     "review_status": "neutral",
@@ -1446,6 +1417,6 @@
     "ir_comment": "",
     "review_note": "IR審査エラー: no json object",
     "source_urls": [],
-    "reviewed_at": "2026-12-24"
+    "reviewed_at": "2026-12-28"
   }
 }
