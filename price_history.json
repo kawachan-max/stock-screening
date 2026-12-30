@@ -7986,9 +7986,9 @@
       "name": "SOLEKIA LIMITED",
       "tab": "general",
       "score": 67,
-      "stock_price": 7820,
+      "stock_price": 7970,
       "theoretical_price": 34644,
-      "upside_percent": 343.0
+      "upside_percent": 334.7
     },
     {
       "date": "2026-12-30",
@@ -8006,9 +8006,9 @@
       "name": "YOSHICON CO LTD",
       "tab": "finance",
       "score": 67,
-      "stock_price": 2006,
+      "stock_price": 2002,
       "theoretical_price": 6770,
-      "upside_percent": 237.5
+      "upside_percent": 238.2
     },
     {
       "date": "2026-12-30",
@@ -8026,9 +8026,9 @@
       "name": "FIRST JUKEN CO LTD",
       "tab": "finance",
       "score": 62,
-      "stock_price": 1025,
+      "stock_price": 1020,
       "theoretical_price": 3192,
-      "upside_percent": 211.4
+      "upside_percent": 213.0
     },
     {
       "date": "2026-12-30",
@@ -8036,9 +8036,9 @@
       "name": "AMG HOLDINGS CO LTD",
       "tab": "finance",
       "score": 60,
-      "stock_price": 2443,
+      "stock_price": 2488,
       "theoretical_price": 7420,
-      "upside_percent": 203.7
+      "upside_percent": 198.2
     },
     {
       "date": "2026-12-30",
@@ -8046,9 +8046,9 @@
       "name": "IMAMURA SECURITIES CO LTD(THE)",
       "tab": "finance",
       "score": 60,
-      "stock_price": 1674,
+      "stock_price": 1679,
       "theoretical_price": 4310,
-      "upside_percent": 157.5
+      "upside_percent": 156.7
     }
   ]
 }
