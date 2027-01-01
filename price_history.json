@@ -8099,6 +8099,56 @@
       "stock_price": 1679,
       "theoretical_price": 4310,
       "upside_percent": 156.7
+    },
+    {
+      "date": "2027-01-02",
+      "code": "6743",
+      "name": "DAIDO SIGNAL CO",
+      "tab": "general",
+      "score": 62,
+      "stock_price": 1128,
+      "theoretical_price": 2487,
+      "upside_percent": 120.5
+    },
+    {
+      "date": "2027-01-02",
+      "code": "5280",
+      "name": "YOSHICON CO LTD",
+      "tab": "finance",
+      "score": 66,
+      "stock_price": 2002,
+      "theoretical_price": 6740,
+      "upside_percent": 236.6
+    },
+    {
+      "date": "2027-01-02",
+      "code": "8935",
+      "name": "FJ NEXT HOLDINGS CO LTD",
+      "tab": "finance",
+      "score": 63,
+      "stock_price": 1765,
+      "theoretical_price": 6940,
+      "upside_percent": 293.2
+    },
+    {
+      "date": "2027-01-02",
+      "code": "8917",
+      "name": "FIRST JUKEN CO LTD",
+      "tab": "finance",
+      "score": 62,
+      "stock_price": 1020,
+      "theoretical_price": 3192,
+      "upside_percent": 213.0
+    },
+    {
+      "date": "2027-01-02",
+      "code": "7175",
+      "name": "IMAMURA SECURITIES CO LTD(THE)",
+      "tab": "finance",
+      "score": 60,
+      "stock_price": 1679,
+      "theoretical_price": 4310,
+      "upside_percent": 156.7
     }
   ]
 }
